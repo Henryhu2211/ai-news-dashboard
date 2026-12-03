@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-02T15:51:27.381Z",
-  "date": "2026年12月2日 15时51分",
+  "updateTime": "2026-12-03T20:21:10.820Z",
+  "date": "2026年12月3日 20时21分",
   "categories": [
     {
       "id": "tech",
@@ -13,20 +13,6 @@
           "source": "Amit Katwala",
           "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
           "time": "2026-12-01"
-        },
-        {
-          "title": "AI is straining America’s open records systems",
-          "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections",
-          "source": "Matthew King",
-          "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-          "time": "2026-11-25"
-        },
-        {
-          "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility",
-          "source": "James O'Donnell",
-          "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-          "time": "2026-11-23"
         }
       ]
     },
@@ -125,13 +111,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
           "time": "2026-11-02"
-        },
-        {
-          "title": "Our newest AI Quest: Mapping the human brain",
-          "summary": "Learn AI literacy via Google’s latest AI Quests lesson on neuroscience, “Polar Peaks.”",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-          "time": "2026-10-26"
         }
       ]
     },
@@ -141,53 +120,39 @@
       "icon": "💼",
       "news": [
         {
-          "title": "Ambani&#8217;s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "title": "The most important indicator in AI hasn&#8217;t turned red yet",
+          "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+          "source": "Tim Fernholz",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "time": "2026-12-03"
+        },
+        {
+          "title": "Aikido quadruples its valuation to $4B, becoming Europe&#8217;s most valuable cybersecurity startup",
+          "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+          "source": "Jagmeet Singh",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "time": "2026-12-03"
+        },
+        {
+          "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+          "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+          "source": "Ivan Mehta",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+          "time": "2026-12-03"
+        },
+        {
+          "title": "Ambani&#8217;s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
           "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
           "source": "Jagmeet Singh",
           "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
           "time": "2026-12-02"
         },
         {
-          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-          "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-          "source": "Tim Fernholz",
-          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-          "time": "2026-12-01"
-        },
-        {
-          "title": "Meta&#8217;s Muse Charm is officially on sale",
-          "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-          "source": "Lucas Ropek",
-          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-          "time": "2026-12-01"
-        },
-        {
-          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo",
-          "source": "Rebecca Bellan",
-          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-          "time": "2026-12-01"
-        },
-        {
-          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-          "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals",
-          "source": "Aisha Malik",
-          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-          "time": "2026-12-01"
-        },
-        {
-          "title": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions",
-          "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-          "source": "Jagmeet Singh",
-          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-          "time": "2026-12-01"
-        },
-        {
-          "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-          "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-          "source": "Marina Temkin",
-          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-          "time": "2026-12-01"
+          "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+          "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+          "source": "Jason Parham",
+          "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+          "time": "2026-12-03"
         }
       ]
     },
@@ -196,6 +161,13 @@
       "name": "商业应用",
       "icon": "💡",
       "news": [
+        {
+          "title": "Building for two complementary modes of AI work",
+          "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer",
+          "source": "MIT Technology Review Insights",
+          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+          "time": "2026-12-03"
+        },
         {
           "title": "Securing the enterprise with AI detection and response",
           "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and s",
@@ -216,13 +188,6 @@
           "source": "Will Douglas Heaven",
           "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
           "time": "2026-11-30"
-        },
-        {
-          "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility",
-          "source": "James O'Donnell",
-          "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-          "time": "2026-11-23"
         }
       ]
     },
@@ -400,6 +365,20 @@
           "time": "2022-12-16"
         },
         {
+          "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+          "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+          "source": "Caroline Haskins",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+          "time": "2026-12-03"
+        },
+        {
+          "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+          "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+          "source": "Joel Khalili",
+          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+          "time": "2026-12-02"
+        },
+        {
           "title": "AI Has So Many Problems. Local AI Might Solve Them All",
           "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
           "source": "Anthony Lydgate",
@@ -418,13 +397,6 @@
           "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
           "source": "Will Knight",
           "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-          "time": "2026-12-01"
-        },
-        {
-          "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-          "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-          "source": "Angela Watercutter",
-          "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
           "time": "2026-12-01"
         }
       ]
