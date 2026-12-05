@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-03T20:21:10.820Z",
-  "date": "2026年12月3日 20时21分",
+  "updateTime": "2026-12-05T02:09:43.738Z",
+  "date": "2026年12月5日 2时9分",
   "categories": [
     {
       "id": "tech",
@@ -21,6 +21,13 @@
       "name": "大厂动态",
       "icon": "🏢",
       "news": [
+        {
+          "title": "The latest AI news we announced in November 2026",
+          "summary": "Here are Google’s latest AI updates from November 2026",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "time": "2026-12-03"
+        },
         {
           "title": "How agents are reshaping software engineering",
           "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
@@ -106,11 +113,144 @@
           "time": "2026-11-10"
         },
         {
-          "title": "The latest AI news we announced in October 2026",
-          "summary": "Here are Google’s latest AI updates from October 2026",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-          "time": "2026-11-02"
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "summary": "暂无摘要",
+          "source": "xhevahir",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the US",
+          "summary": "暂无摘要",
+          "source": "cisc",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]",
+          "summary": "暂无摘要",
+          "source": "diskmuncher",
+          "url": "https://www.youtube.com/watch?v=41YCqYYxq_Y",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+          "summary": "暂无摘要",
+          "source": "acossta",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "AI-Generated Math Is Littered with Problems. Humans Are Trying to Fix It with AI",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "People Are Adding Typos to Their Writing to Seem Less Like AI",
+          "summary": "暂无摘要",
+          "source": "bookofjoe",
+          "url": "https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "summary": "暂无摘要",
+          "source": "maplet",
+          "url": "https://echo.ls/dots-cwc/",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "AI math owes us trust, it does not owe us understanding",
+          "summary": "暂无摘要",
+          "source": "vumgl",
+          "url": "https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI's Riemann \"proof\" is a proof in name only",
+          "summary": "暂无摘要",
+          "source": "GeoAtreides",
+          "url": "https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+          "summary": "暂无摘要",
+          "source": "shreshthrajan",
+          "url": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "OpenAI's Win Overturned in News Outlets' Copyright Appeal",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://news.bloomberglaw.com/ip-law/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Martin Shkreli Claims OpenAI Has Disclosed a P=BQP Result to US Intelligence",
+          "summary": "暂无摘要",
+          "source": "AznHisoka",
+          "url": "https://officechai.com/ai/martin-shkreli-claims-openai-has-disclosed-a-pbqp-result-to-us-intelligence-says-p-256-curve-has-a-practical-break/",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
+          "summary": "暂无摘要",
+          "source": "reasonableklout",
+          "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Free AI Stock Screener",
+          "summary": "暂无摘要",
+          "source": "chartwidgets",
+          "url": "https://www.quotelinks.com/screener.html",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI Is Changing Jobs. Our Data Need to Catch Up",
+          "summary": "暂无摘要",
+          "source": "NomNew",
+          "url": "https://economicsofai.substack.com/p/ai-is-changing-jobs-our-data-need",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Convert your OpenAI fine-tuning file before the Dec 15 cutoff",
+          "summary": "暂无摘要",
+          "source": "jmalhot",
+          "url": "https://attempts.ai/openai-fine-tuning-migration/",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+          "summary": "暂无摘要",
+          "source": "arsentev",
+          "url": "https://github.com/arsentev-ai/arsguard",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
+          "summary": "暂无摘要",
+          "source": "ColinWright",
+          "url": "https://archive.ph/NgmHY#selection-853.0-853.69",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "How close is AI to solving geolocation?",
+          "summary": "暂无摘要",
+          "source": "kobiakor",
+          "url": "https://oceanir.ai/blog/announcements/manta-1-1",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Port your codebase to Rust with AI coding agents",
+          "summary": "暂无摘要",
+          "source": "bakigul",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "time": "2026-12-04"
         }
       ]
     },
@@ -119,6 +259,27 @@
       "name": "行业咨询",
       "icon": "💼",
       "news": [
+        {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "暂无摘要",
+          "source": "Julie Bort",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "source": "Kirsten Korosec",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+          "source": "Jagmeet Singh",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "time": "2026-12-03"
+        },
         {
           "title": "The most important indicator in AI hasn&#8217;t turned red yet",
           "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
@@ -141,18 +302,151 @@
           "time": "2026-12-03"
         },
         {
-          "title": "Ambani&#8217;s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-          "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-          "source": "Jagmeet Singh",
-          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-          "time": "2026-12-02"
-        },
-        {
           "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
           "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
           "source": "Jason Parham",
           "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
           "time": "2026-12-03"
+        },
+        {
+          "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the US",
+          "summary": "暂无摘要",
+          "source": "cisc",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "AI-Generated Math Is Littered with Problems. Humans Are Trying to Fix It with AI",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "People Are Adding Typos to Their Writing to Seem Less Like AI",
+          "summary": "暂无摘要",
+          "source": "bookofjoe",
+          "url": "https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "AI math owes us trust, it does not owe us understanding",
+          "summary": "暂无摘要",
+          "source": "vumgl",
+          "url": "https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI's Riemann \"proof\" is a proof in name only",
+          "summary": "暂无摘要",
+          "source": "GeoAtreides",
+          "url": "https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+          "summary": "暂无摘要",
+          "source": "shreshthrajan",
+          "url": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins",
+          "summary": "暂无摘要",
+          "source": "haunter",
+          "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
+          "summary": "暂无摘要",
+          "source": "reasonableklout",
+          "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Free AI Stock Screener",
+          "summary": "暂无摘要",
+          "source": "chartwidgets",
+          "url": "https://www.quotelinks.com/screener.html",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI Is Changing Jobs. Our Data Need to Catch Up",
+          "summary": "暂无摘要",
+          "source": "NomNew",
+          "url": "https://economicsofai.substack.com/p/ai-is-changing-jobs-our-data-need",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+          "summary": "暂无摘要",
+          "source": "arsentev",
+          "url": "https://github.com/arsentev-ai/arsguard",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "How close is AI to solving geolocation?",
+          "summary": "暂无摘要",
+          "source": "kobiakor",
+          "url": "https://oceanir.ai/blog/announcements/manta-1-1",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Port your codebase to Rust with AI coding agents",
+          "summary": "暂无摘要",
+          "source": "bakigul",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "An ESP32 board that lets an AI agent drive your own iPhone (BLE HID and AirPlay)",
+          "summary": "暂无摘要",
+          "source": "wenxindev",
+          "url": "https://www.attentionagi.com/text",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
+          "summary": "暂无摘要",
+          "source": "g-b-r",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Airlock – Egress firewall for AI agents with hash-chained immutable ledger",
+          "summary": "暂无摘要",
+          "source": "ramo5150",
+          "url": "https://github.com/rcortez056-spec/airlock",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Liva AI (YC S25): First Leaderboard for EQ in Voice AI",
+          "summary": "暂无摘要",
+          "source": "ashlleymo",
+          "url": "https://twitter.com/bigvalleyblue/status/2128927323600679187",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+          "summary": "暂无摘要",
+          "source": "bookofjoe",
+          "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
+          "summary": "暂无摘要",
+          "source": "Fares-Solomon",
+          "url": "https://attic-pi.vercel.app/",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Mediterraneo: An Ultima Online shard where AI kings rule, trade, wage war",
+          "summary": "暂无摘要",
+          "source": "PigiVinci83",
+          "url": "https://uo-mediterraneo.world/en/index.html",
+          "time": "2026-12-04"
         }
       ]
     },
@@ -365,6 +659,153 @@
           "time": "2022-12-16"
         },
         {
+          "title": "Clashes of Tech and the US Government",
+          "summary": "暂无摘要",
+          "source": "bobbiechen",
+          "url": "https://digitalseams.com/blog/assorted-links-2026-03-01",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the US",
+          "summary": "暂无摘要",
+          "source": "cisc",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "AI-Generated Math Is Littered with Problems. Humans Are Trying to Fix It with AI",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "People Are Adding Typos to Their Writing to Seem Less Like AI",
+          "summary": "暂无摘要",
+          "source": "bookofjoe",
+          "url": "https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html",
+          "time": "2026-12-05"
+        },
+        {
+          "title": "AI math owes us trust, it does not owe us understanding",
+          "summary": "暂无摘要",
+          "source": "vumgl",
+          "url": "https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI's Riemann \"proof\" is a proof in name only",
+          "summary": "暂无摘要",
+          "source": "GeoAtreides",
+          "url": "https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+          "summary": "暂无摘要",
+          "source": "shreshthrajan",
+          "url": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
+          "summary": "暂无摘要",
+          "source": "reasonableklout",
+          "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Free AI Stock Screener",
+          "summary": "暂无摘要",
+          "source": "chartwidgets",
+          "url": "https://www.quotelinks.com/screener.html",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI Is Changing Jobs. Our Data Need to Catch Up",
+          "summary": "暂无摘要",
+          "source": "NomNew",
+          "url": "https://economicsofai.substack.com/p/ai-is-changing-jobs-our-data-need",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+          "summary": "暂无摘要",
+          "source": "arsentev",
+          "url": "https://github.com/arsentev-ai/arsguard",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "How close is AI to solving geolocation?",
+          "summary": "暂无摘要",
+          "source": "kobiakor",
+          "url": "https://oceanir.ai/blog/announcements/manta-1-1",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Port your codebase to Rust with AI coding agents",
+          "summary": "暂无摘要",
+          "source": "bakigul",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "An ESP32 board that lets an AI agent drive your own iPhone (BLE HID and AirPlay)",
+          "summary": "暂无摘要",
+          "source": "wenxindev",
+          "url": "https://www.attentionagi.com/text",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
+          "summary": "暂无摘要",
+          "source": "g-b-r",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Airlock – Egress firewall for AI agents with hash-chained immutable ledger",
+          "summary": "暂无摘要",
+          "source": "ramo5150",
+          "url": "https://github.com/rcortez056-spec/airlock",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Liva AI (YC S25): First Leaderboard for EQ in Voice AI",
+          "summary": "暂无摘要",
+          "source": "ashlleymo",
+          "url": "https://twitter.com/bigvalleyblue/status/2128927323600679187",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+          "summary": "暂无摘要",
+          "source": "bookofjoe",
+          "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
+          "summary": "暂无摘要",
+          "source": "Fares-Solomon",
+          "url": "https://attic-pi.vercel.app/",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "Mediterraneo: An Ultima Online shard where AI kings rule, trade, wage war",
+          "summary": "暂无摘要",
+          "source": "PigiVinci83",
+          "url": "https://uo-mediterraneo.world/en/index.html",
+          "time": "2026-12-04"
+        },
+        {
+          "title": "AI Kids Toys Are Close to Extinction This Christmas",
+          "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+          "source": "Sophie Charara",
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+          "time": "2026-12-04"
+        },
+        {
           "title": "The Jensen Huang Scandal Has Only Gotten Worse",
           "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
           "source": "Caroline Haskins",
@@ -390,13 +831,6 @@
           "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
           "source": "Emily Mullin",
           "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-          "time": "2026-12-01"
-        },
-        {
-          "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-          "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-          "source": "Will Knight",
-          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
           "time": "2026-12-01"
         }
       ]
