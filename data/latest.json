@@ -1,12 +1,159 @@
 {
-  "updateTime": "2026-12-07T01:36:36.460Z",
-  "date": "2026年12月7日 1时36分",
+  "updateTime": "2026-12-08T06:36:17.923Z",
+  "date": "2026年12月8日 6时36分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
+        {
+          "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability",
+          "summary": "暂无摘要",
+          "source": "nothrowaways",
+          "url": "https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Sociology Is Harder Than Math: Why AI Cant Solve a Single Major Societal Problem",
+          "summary": "暂无摘要",
+          "source": "axiologist",
+          "url": "https://emeraldbook.org/news/dec-0526-2/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Shingles vaccine prevents dementia later in life",
+          "summary": "暂无摘要",
+          "source": "400thecat",
+          "url": "https://www.science.org/content/blog-post/more-impossible-ignore-vaccine-effects",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Tornado Cash Users Pull 34,900 ETH After Ethereum Foundation Warning",
+          "summary": "暂无摘要",
+          "source": "negura",
+          "url": "https://thedefiant.io/newsletter/defi-daily/tornado-cash-users-pull-34-900-eth-after-ethereum-foundation-warning",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "The New Autodidacts: Lifelong Learning in the Age of MasterClass",
+          "summary": "暂无摘要",
+          "source": "samclemens",
+          "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Show HN: Hook and Cliff – which AI short-drama story lanes are growing this week",
+          "summary": "暂无摘要",
+          "source": "likaiwei",
+          "url": "https://www.hookandcliff.com",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Can AI make mathematics more human?",
+          "summary": "暂无摘要",
+          "source": "d_tr",
+          "url": "https://www.scientificamerican.com/article/can-ai-make-mathematics-more-human/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI Quantum Computing Discoveries Presents Threats to Secrets",
+          "summary": "暂无摘要",
+          "source": "williamhartley",
+          "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "US-China rivalry makes AI more dangerous",
+          "summary": "暂无摘要",
+          "source": "giuliomagnifico",
+          "url": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "SteelScript – a Rust-inspired compiled language for Arch Linux",
+          "summary": "暂无摘要",
+          "source": "MrDudeMan",
+          "url": "https://github.com/bubzillabutts-tech/steelscript",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Apps built with AI tools keep leaking the same way",
+          "summary": "暂无摘要",
+          "source": "titusblair",
+          "url": "https://mysamureye.com/vibe-coded-breaches/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "This Article Was Not AI-Generated",
+          "summary": "暂无摘要",
+          "source": "lumpa",
+          "url": "https://www.thepythoncodingstack.com/p/this-article-was-not-ai-generated",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Pangram's CEO admits AI detectors just don't work",
+          "summary": "暂无摘要",
+          "source": "pierrefermat1",
+          "url": "https://fullanalysis.substack.com/p/pangrams-ceo-admits-ai-detectors-just-dont-work",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI Questions [video]",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.youtube.com/watch?v=_nW1bK8LOxU",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Principles of Deep Representation Learning via Low-Dimensional Models",
+          "summary": "暂无摘要",
+          "source": "Alex5758",
+          "url": "https://deepthink-umich.github.io/tutorial/neurips2026/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "ORGWorld: Evaluating Organizational Intelligence in AI Agents",
+          "summary": "暂无摘要",
+          "source": "Naracion",
+          "url": "https://orgworld.2act.ai/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "summary": "暂无摘要",
+          "source": "ComputedCamp995",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "summary": "暂无摘要",
+          "source": "1659447091",
+          "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm",
+          "source": "Will Douglas Heaven",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "time": "2026-12-07"
+        },
         {
           "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
           "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, whi",
@@ -21,6 +168,13 @@
       "name": "大厂动态",
       "icon": "🏢",
       "news": [
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "time": "2026-12-07"
+        },
         {
           "title": "The latest AI news we announced in November 2026",
           "summary": "Here are Google’s latest AI updates from November 2026",
@@ -111,6 +265,146 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
           "time": "2026-11-10"
+        },
+        {
+          "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability",
+          "summary": "暂无摘要",
+          "source": "nothrowaways",
+          "url": "https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Sociology Is Harder Than Math: Why AI Cant Solve a Single Major Societal Problem",
+          "summary": "暂无摘要",
+          "source": "axiologist",
+          "url": "https://emeraldbook.org/news/dec-0526-2/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Show HN: Hook and Cliff – which AI short-drama story lanes are growing this week",
+          "summary": "暂无摘要",
+          "source": "likaiwei",
+          "url": "https://www.hookandcliff.com",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Can AI make mathematics more human?",
+          "summary": "暂无摘要",
+          "source": "d_tr",
+          "url": "https://www.scientificamerican.com/article/can-ai-make-mathematics-more-human/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI Quantum Computing Discoveries Presents Threats to Secrets",
+          "summary": "暂无摘要",
+          "source": "williamhartley",
+          "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "US-China rivalry makes AI more dangerous",
+          "summary": "暂无摘要",
+          "source": "giuliomagnifico",
+          "url": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Apps built with AI tools keep leaking the same way",
+          "summary": "暂无摘要",
+          "source": "titusblair",
+          "url": "https://mysamureye.com/vibe-coded-breaches/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "This Article Was Not AI-Generated",
+          "summary": "暂无摘要",
+          "source": "lumpa",
+          "url": "https://www.thepythoncodingstack.com/p/this-article-was-not-ai-generated",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "The Red Flags OpenAI Ignored Before a Mass School Shooting",
+          "summary": "暂无摘要",
+          "source": "tortilla",
+          "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Pangram's CEO admits AI detectors just don't work",
+          "summary": "暂无摘要",
+          "source": "pierrefermat1",
+          "url": "https://fullanalysis.substack.com/p/pangrams-ceo-admits-ai-detectors-just-dont-work",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI Questions [video]",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.youtube.com/watch?v=_nW1bK8LOxU",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "ORGWorld: Evaluating Organizational Intelligence in AI Agents",
+          "summary": "暂无摘要",
+          "source": "Naracion",
+          "url": "https://orgworld.2act.ai/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Meta Is Contributing Velox to the Linux Foundation",
+          "summary": "暂无摘要",
+          "source": "joexov",
+          "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "summary": "暂无摘要",
+          "source": "ComputedCamp995",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "summary": "暂无摘要",
+          "source": "1659447091",
+          "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+          "summary": "暂无摘要",
+          "source": "michaeloblak",
+          "url": "https://github.com/jb41/ooz",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "FactOne: Free browser extension that catches AI hallucinations in real time",
+          "summary": "暂无摘要",
+          "source": "FactOne",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/jjfhkhmjkocjbcodcbjmcopnmdncfadp",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "time": "2026-12-08"
         }
       ]
     },
@@ -120,6 +414,13 @@
       "icon": "💼",
       "news": [
         {
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+          "source": "Ivan Mehta",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "time": "2026-12-07"
+        },
+        {
           "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
           "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
           "source": "Jagmeet Singh",
@@ -128,7 +429,7 @@
         },
         {
           "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
           "source": "Anthony Ha",
           "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
           "time": "2026-12-06"
@@ -148,20 +449,6 @@
           "time": "2026-12-04"
         },
         {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-          "source": "Jagmeet Singh",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-          "time": "2026-12-03"
-        },
-        {
-          "title": "The most important indicator in AI hasn&#8217;t turned red yet",
-          "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-          "source": "Tim Fernholz",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-          "time": "2026-12-03"
-        },
-        {
           "title": "Tidal Is Building a Safe Haven From AI Music Slop",
           "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
           "source": "Reece Rogers",
@@ -174,6 +461,146 @@
           "source": "Jason Parham",
           "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
           "time": "2026-12-03"
+        },
+        {
+          "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability",
+          "summary": "暂无摘要",
+          "source": "nothrowaways",
+          "url": "https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Sociology Is Harder Than Math: Why AI Cant Solve a Single Major Societal Problem",
+          "summary": "暂无摘要",
+          "source": "axiologist",
+          "url": "https://emeraldbook.org/news/dec-0526-2/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Show HN: Hook and Cliff – which AI short-drama story lanes are growing this week",
+          "summary": "暂无摘要",
+          "source": "likaiwei",
+          "url": "https://www.hookandcliff.com",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Can AI make mathematics more human?",
+          "summary": "暂无摘要",
+          "source": "d_tr",
+          "url": "https://www.scientificamerican.com/article/can-ai-make-mathematics-more-human/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI Quantum Computing Discoveries Presents Threats to Secrets",
+          "summary": "暂无摘要",
+          "source": "williamhartley",
+          "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "US-China rivalry makes AI more dangerous",
+          "summary": "暂无摘要",
+          "source": "giuliomagnifico",
+          "url": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Apps built with AI tools keep leaking the same way",
+          "summary": "暂无摘要",
+          "source": "titusblair",
+          "url": "https://mysamureye.com/vibe-coded-breaches/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "This Article Was Not AI-Generated",
+          "summary": "暂无摘要",
+          "source": "lumpa",
+          "url": "https://www.thepythoncodingstack.com/p/this-article-was-not-ai-generated",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Pangram's CEO admits AI detectors just don't work",
+          "summary": "暂无摘要",
+          "source": "pierrefermat1",
+          "url": "https://fullanalysis.substack.com/p/pangrams-ceo-admits-ai-detectors-just-dont-work",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI Questions [video]",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.youtube.com/watch?v=_nW1bK8LOxU",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "ORGWorld: Evaluating Organizational Intelligence in AI Agents",
+          "summary": "暂无摘要",
+          "source": "Naracion",
+          "url": "https://orgworld.2act.ai/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "The Stock Market Is Open Late Now – Matt Levine",
+          "summary": "暂无摘要",
+          "source": "dsubburam",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-07/the-stock-market-is-open-late-now",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "summary": "暂无摘要",
+          "source": "ComputedCamp995",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "summary": "暂无摘要",
+          "source": "1659447091",
+          "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
+          "summary": "暂无摘要",
+          "source": "gwu78",
+          "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+          "summary": "暂无摘要",
+          "source": "michaeloblak",
+          "url": "https://github.com/jb41/ooz",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "FactOne: Free browser extension that catches AI hallucinations in real time",
+          "summary": "暂无摘要",
+          "source": "FactOne",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/jjfhkhmjkocjbcodcbjmcopnmdncfadp",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Mathematicians must emerge from the stages of AI grief",
+          "summary": "暂无摘要",
+          "source": "bookofjoe",
+          "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+          "time": "2026-12-08"
         }
       ]
     },
@@ -182,6 +609,13 @@
       "name": "商业应用",
       "icon": "💡",
       "news": [
+        {
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ",
+          "source": "James O'Donnell",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "time": "2026-12-07"
+        },
         {
           "title": "Building for two complementary modes of AI work",
           "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer",
