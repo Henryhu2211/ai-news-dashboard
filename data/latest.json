@@ -1,12 +1,19 @@
 {
-  "updateTime": "2026-12-09T04:26:50.276Z",
-  "date": "2026年12月9日 4时26分",
+  "updateTime": "2026-12-10T08:39:23.621Z",
+  "date": "2026年12月10日 8时39分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
+        {
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove",
+          "source": "Amit Katwala",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "time": "2026-12-09"
+        },
         {
           "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
           "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ",
@@ -20,13 +27,6 @@
           "source": "Will Douglas Heaven",
           "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
           "time": "2026-12-07"
-        },
-        {
-          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-          "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, whi",
-          "source": "Amit Katwala",
-          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-          "time": "2026-12-01"
         }
       ]
     },
@@ -35,6 +35,20 @@
       "name": "大厂动态",
       "icon": "🏢",
       "news": [
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "time": "2026-12-09"
+        },
+        {
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "time": "2026-12-09"
+        },
         {
           "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
           "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
@@ -125,13 +139,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
           "time": "2026-11-11"
-        },
-        {
-          "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-          "summary": "A new online archive of Esther Mahlangu’s life and art is now on Google Arts & Culture.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-          "time": "2026-11-11"
         }
       ]
     },
@@ -141,25 +148,53 @@
       "icon": "💼",
       "news": [
         {
-          "title": "Roblox brings its AI game-creation tool Build to the US",
-          "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
-          "source": "Aisha Malik",
-          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-          "time": "2026-12-08"
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+          "source": "Lucas Ropek",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "time": "2026-12-09"
         },
         {
-          "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-          "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi",
-          "source": "Aisha Malik",
-          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-          "time": "2026-12-08"
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "source": "Julie Bort",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "time": "2026-12-09"
         },
         {
-          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-          "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to ",
-          "source": "Ram Iyer",
-          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-          "time": "2026-12-08"
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "source": "Tim Fernholz",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "time": "2026-12-09"
+        },
+        {
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center dev",
+          "source": "Rebecca Bellan",
+          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "time": "2026-12-09"
+        },
+        {
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+          "source": "Sarah Perez",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "time": "2026-12-09"
+        },
+        {
+          "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
+          "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans ",
+          "source": "Tim Fernholz",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+          "time": "2026-12-09"
+        },
+        {
+          "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+          "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+          "source": "Joel Khalili",
+          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+          "time": "2026-12-10"
         },
         {
           "title": "Tidal Is Building a Safe Haven From AI Music Slop",
@@ -167,153 +202,6 @@
           "source": "Reece Rogers",
           "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
           "time": "2026-12-06"
-        },
-        {
-          "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-          "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-          "source": "Jason Parham",
-          "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-          "time": "2026-12-03"
-        },
-        {
-          "title": "Did Anthropic Stage a False Flag \"Chinese AI Cyberattack\"?",
-          "summary": "暂无摘要",
-          "source": "Leary",
-          "url": "https://twitter.com/KimChiSpicey/status/2130234169938891014",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Rain World faces AI-art accusations over official merch",
-          "summary": "暂无摘要",
-          "source": "fireflysentinel",
-          "url": "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Microsoft says 'humanity has lost control' of AI",
-          "summary": "暂无摘要",
-          "source": "girish_r",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "America's jobs market defies the AI doomsters",
-          "summary": "暂无摘要",
-          "source": "andsoitis",
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/04/c769699a-8f5e-4e67-bf87-2b90232302f9",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Can a rudderless Substack thrive in the AI era?",
-          "summary": "暂无摘要",
-          "source": "andsoitis",
-          "url": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Hermes AI Agent by Nous Research – Official Site",
-          "summary": "暂无摘要",
-          "source": "qainsights",
-          "url": "https://hermesagent.com",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Generating Worlds with AI That Obey Physical Laws",
-          "summary": "暂无摘要",
-          "source": "DeepLogin",
-          "url": "https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Some AI may be too dangerous for private firms to possess, Microsoft says",
-          "summary": "暂无摘要",
-          "source": "bookofjoe",
-          "url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "AI meets its match. The rising cost of money",
-          "summary": "暂无摘要",
-          "source": "gwu78",
-          "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Show HN: Perks Reminder – Credit card perks memory for AI agents (MCP and CLI)",
-          "summary": "暂无摘要",
-          "source": "lifan-builds",
-          "url": "https://github.com/lifan-builds/perks-reminder",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "The AMD Ryzen Halo AI 128GB Doesn't Suck",
-          "summary": "暂无摘要",
-          "source": "SamInTheShell",
-          "url": "https://hyperkube.org/blog/the-amd-ryzen-halo-ai-128gb-doesn-t-suck",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
-          "summary": "暂无摘要",
-          "source": "harscoat",
-          "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Startup's statement on slashing 11 software dev positions to pay for more tokens",
-          "summary": "暂无摘要",
-          "source": "pcthrowaway",
-          "url": "https://engineering.uncountable.com/read-this-first/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
-          "summary": "暂无摘要",
-          "source": "pd33",
-          "url": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "AI made me quit my developer career",
-          "summary": "暂无摘要",
-          "source": "mrkn1",
-          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "AI-based antitrust suit filed against nation's largest health insurers",
-          "summary": "暂无摘要",
-          "source": "gwu78",
-          "url": "https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Show HN: CrawlCheck – free check of what AI crawlers get from your site",
-          "summary": "暂无摘要",
-          "source": "emmanss",
-          "url": "https://crawlcheck.io/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Harness engineering patterns for building with AI coding tools",
-          "summary": "暂无摘要",
-          "source": "jeremee",
-          "url": "https://www.jereme.net/writings/harness-engineering-patterns",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Satya Nadella calls for AI regulations",
-          "summary": "暂无摘要",
-          "source": "vinyl7",
-          "url": "https://twitter.com/satyanadella/status/2130308889682063790",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
-          "summary": "暂无摘要",
-          "source": "SLHamlet",
-          "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
-          "time": "2026-12-08"
         }
       ]
     },
@@ -323,8 +211,15 @@
       "icon": "💡",
       "news": [
         {
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove",
+          "source": "Amit Katwala",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "time": "2026-12-09"
+        },
+        {
           "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Cryptography—which hides sensitive data like bank informa",
           "source": "James O'Donnell",
           "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
           "time": "2026-12-07"
@@ -349,13 +244,6 @@
           "source": "MIT Technology Review Insights",
           "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
           "time": "2026-12-01"
-        },
-        {
-          "title": "AI has helped crack the No. 1 problem in math. What now?",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last wee",
-          "source": "Will Douglas Heaven",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-          "time": "2026-11-30"
         }
       ]
     },
@@ -533,25 +421,25 @@
           "time": "2022-12-16"
         },
         {
+          "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+          "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+          "source": "Joel Khalili",
+          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+          "time": "2026-12-10"
+        },
+        {
+          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+          "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+          "source": "Caroline Haskins, Paresh Dave",
+          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+          "time": "2026-12-09"
+        },
+        {
           "title": "Tidal Is Building a Safe Haven From AI Music Slop",
           "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
           "source": "Reece Rogers",
           "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
           "time": "2026-12-06"
-        },
-        {
-          "title": "AI Kids Toys Are Close to Extinction This Christmas",
-          "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-          "source": "Sophie Charara",
-          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-          "time": "2026-12-04"
-        },
-        {
-          "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-          "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-          "source": "Caroline Haskins",
-          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-          "time": "2026-12-03"
         }
       ]
     }
