@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-10T08:39:23.621Z",
-  "date": "2026年12月10日 8时39分",
+  "updateTime": "2026-12-11T09:55:12.088Z",
+  "date": "2026年12月11日 9时55分",
   "categories": [
     {
       "id": "tech",
@@ -35,6 +35,27 @@
       "name": "大厂动态",
       "icon": "🏢",
       "news": [
+        {
+          "title": "New updates to SynthID Detector",
+          "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "time": "2026-12-10"
+        },
+        {
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "time": "2026-12-10"
+        },
+        {
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "time": "2026-12-10"
+        },
         {
           "title": "Try your Google AI Ultra plan in eligible coding agents",
           "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -125,20 +146,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
           "time": "2026-11-17"
-        },
-        {
-          "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-          "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-          "time": "2026-11-12"
-        },
-        {
-          "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-          "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-          "time": "2026-11-11"
         }
       ]
     },
@@ -147,6 +154,27 @@
       "name": "行业咨询",
       "icon": "💼",
       "news": [
+        {
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+          "source": "Ivan Mehta",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "time": "2026-12-11"
+        },
+        {
+          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+          "source": "Sarah Perez",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "time": "2026-12-10"
+        },
+        {
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "source": "Jagmeet Singh",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "time": "2026-12-10"
+        },
         {
           "title": "Former product chief at X launches trust infrastructure startup called Foil",
           "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
@@ -169,25 +197,11 @@
           "time": "2026-12-09"
         },
         {
-          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-          "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center dev",
-          "source": "Rebecca Bellan",
-          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-          "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-          "source": "Sarah Perez",
-          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
-          "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans ",
-          "source": "Tim Fernholz",
-          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-          "time": "2026-12-09"
+          "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+          "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+          "source": "Reece Rogers",
+          "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+          "time": "2026-12-10"
         },
         {
           "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -195,13 +209,6 @@
           "source": "Joel Khalili",
           "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
           "time": "2026-12-10"
-        },
-        {
-          "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-          "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-          "source": "Reece Rogers",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-          "time": "2026-12-06"
         }
       ]
     },
@@ -421,6 +428,27 @@
           "time": "2022-12-16"
         },
         {
+          "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+          "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+          "source": "Louise Matsakis",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+          "time": "2026-12-11"
+        },
+        {
+          "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+          "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+          "source": "Lauren Goode, Louise Matsakis",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "time": "2026-12-10"
+        },
+        {
+          "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+          "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+          "source": "Will Knight",
+          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+          "time": "2026-12-10"
+        },
+        {
           "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
           "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
           "source": "Joel Khalili",
@@ -433,13 +461,6 @@
           "source": "Caroline Haskins, Paresh Dave",
           "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
           "time": "2026-12-09"
-        },
-        {
-          "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-          "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-          "source": "Reece Rogers",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-          "time": "2026-12-06"
         }
       ]
     }
