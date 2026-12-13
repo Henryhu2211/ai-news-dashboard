@@ -1,12 +1,152 @@
 {
-  "updateTime": "2026-12-12T10:21:14.164Z",
-  "date": "2026年12月12日 10时21分",
+  "updateTime": "2026-12-13T08:17:40.860Z",
+  "date": "2026年12月13日 8时17分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
+        {
+          "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+          "summary": "暂无摘要",
+          "source": "ericwoodard",
+          "url": "https://snapshot.news/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Names (By Jochen Voss)",
+          "summary": "暂无摘要",
+          "source": "networked",
+          "url": "https://www.seehuhn.de/blog/ai-names/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+          "summary": "暂无摘要",
+          "source": "officialgovera",
+          "url": "https://aioceanblue.com/agentproof/linked-system/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Igotchu – Catch auth, payment, and DB bugs in AI-built apps before prod",
+          "summary": "暂无摘要",
+          "source": "Abhi_1221",
+          "url": "https://github.com/abhijeeth12/igotchu",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+          "summary": "暂无摘要",
+          "source": "gargan",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Anthropic Wants to Own the Corporate AI Casino",
+          "summary": "暂无摘要",
+          "source": "moonypto",
+          "url": "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The case against a zero-sum AI race",
+          "summary": "暂无摘要",
+          "source": "girish_r",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+          "summary": "暂无摘要",
+          "source": "sonabinu",
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Agent Routines, a free library of 72 copy-paste AI agent routines",
+          "summary": "暂无摘要",
+          "source": "saikrishnau",
+          "url": "https://agentroutines.si/r",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+          "summary": "暂无摘要",
+          "source": "ycsr1349",
+          "url": "https://wanmint.com/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+          "summary": "暂无摘要",
+          "source": "LucastheDev",
+          "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Human babies are better than AI at learning language",
+          "summary": "暂无摘要",
+          "source": "billybuckwheat",
+          "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Reddit user: \"I don't think life is worth living if AI is going to stick around\"",
+          "summary": "暂无摘要",
+          "source": "AmbroseBierce",
+          "url": "https://www.reddit.com/r/antiai/comments/1yjcxpf/i_dont_think_life_is_worth_living_if_ai_is_going/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+          "summary": "暂无摘要",
+          "source": "kennethologist",
+          "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Uptime monitoring for AI features, not just status codes",
+          "summary": "暂无摘要",
+          "source": "eswar110",
+          "url": "https://spotdowntime.com",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Interactive 3D Engine for Learning",
+          "summary": "暂无摘要",
+          "source": "lawgimenez",
+          "url": "https://gmnz.xyz/motorlab/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Is Killing Capitalism. No",
+          "summary": "暂无摘要",
+          "source": "zrn900",
+          "url": "https://populartechnology.substack.com/p/ai-is-killing-capitalism-no-really",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Machine-verified Lean 4 disproof of Kuznetsov's Problem (1975)",
+          "summary": "暂无摘要",
+          "source": "swarmtips",
+          "url": "https://swarm.tips/research/kuznetsov-topological-completeness/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+          "summary": "暂无摘要",
+          "source": "firesteelrain",
+          "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Effect",
+          "summary": "暂无摘要",
+          "source": "thunderbong",
+          "url": "https://en.wikipedia.org/wiki/AI_effect",
+          "time": "2026-12-13"
+        },
         {
           "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
           "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove",
@@ -146,6 +286,146 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
           "time": "2026-11-17"
+        },
+        {
+          "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+          "summary": "暂无摘要",
+          "source": "1659447091",
+          "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+          "summary": "暂无摘要",
+          "source": "ericwoodard",
+          "url": "https://snapshot.news/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Names (By Jochen Voss)",
+          "summary": "暂无摘要",
+          "source": "networked",
+          "url": "https://www.seehuhn.de/blog/ai-names/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Up to 303M Anthropic shares can hit the market Tuesday",
+          "summary": "暂无摘要",
+          "source": "mdinganas",
+          "url": "https://runtimewire.com/article/up-to-303-million-anthropic-shares-can-hit-the-market-tuesday",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+          "summary": "暂无摘要",
+          "source": "officialgovera",
+          "url": "https://aioceanblue.com/agentproof/linked-system/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Igotchu – Catch auth, payment, and DB bugs in AI-built apps before prod",
+          "summary": "暂无摘要",
+          "source": "Abhi_1221",
+          "url": "https://github.com/abhijeeth12/igotchu",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+          "summary": "暂无摘要",
+          "source": "gargan",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Anthropic Wants to Own the Corporate AI Casino",
+          "summary": "暂无摘要",
+          "source": "moonypto",
+          "url": "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The case against a zero-sum AI race",
+          "summary": "暂无摘要",
+          "source": "girish_r",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+          "summary": "暂无摘要",
+          "source": "sonabinu",
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Agent Routines, a free library of 72 copy-paste AI agent routines",
+          "summary": "暂无摘要",
+          "source": "saikrishnau",
+          "url": "https://agentroutines.si/r",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+          "summary": "暂无摘要",
+          "source": "ycsr1349",
+          "url": "https://wanmint.com/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+          "summary": "暂无摘要",
+          "source": "LucastheDev",
+          "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Human babies are better than AI at learning language",
+          "summary": "暂无摘要",
+          "source": "billybuckwheat",
+          "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Reddit user: \"I don't think life is worth living if AI is going to stick around\"",
+          "summary": "暂无摘要",
+          "source": "AmbroseBierce",
+          "url": "https://www.reddit.com/r/antiai/comments/1yjcxpf/i_dont_think_life_is_worth_living_if_ai_is_going/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+          "summary": "暂无摘要",
+          "source": "kennethologist",
+          "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Uptime monitoring for AI features, not just status codes",
+          "summary": "暂无摘要",
+          "source": "eswar110",
+          "url": "https://spotdowntime.com",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Is Killing Capitalism. No",
+          "summary": "暂无摘要",
+          "source": "zrn900",
+          "url": "https://populartechnology.substack.com/p/ai-is-killing-capitalism-no-really",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+          "summary": "暂无摘要",
+          "source": "firesteelrain",
+          "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Effect",
+          "summary": "暂无摘要",
+          "source": "thunderbong",
+          "url": "https://en.wikipedia.org/wiki/AI_effect",
+          "time": "2026-12-13"
         }
       ]
     },
@@ -154,6 +434,13 @@
       "name": "行业咨询",
       "icon": "💼",
       "news": [
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "source": "Anthony Ha",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "time": "2026-12-12"
+        },
         {
           "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
           "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
@@ -183,20 +470,6 @@
           "time": "2026-12-10"
         },
         {
-          "title": "Former product chief at X launches trust infrastructure startup called Foil",
-          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-          "source": "Lucas Ropek",
-          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-          "time": "2026-12-09"
-        },
-        {
-          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-          "source": "Julie Bort",
-          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-          "time": "2026-12-09"
-        },
-        {
           "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
           "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
           "source": "Reece Rogers",
@@ -209,6 +482,146 @@
           "source": "Joel Khalili",
           "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
           "time": "2026-12-10"
+        },
+        {
+          "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+          "summary": "暂无摘要",
+          "source": "ericwoodard",
+          "url": "https://snapshot.news/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Names (By Jochen Voss)",
+          "summary": "暂无摘要",
+          "source": "networked",
+          "url": "https://www.seehuhn.de/blog/ai-names/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Up to 303M Anthropic shares can hit the market Tuesday",
+          "summary": "暂无摘要",
+          "source": "mdinganas",
+          "url": "https://runtimewire.com/article/up-to-303-million-anthropic-shares-can-hit-the-market-tuesday",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+          "summary": "暂无摘要",
+          "source": "officialgovera",
+          "url": "https://aioceanblue.com/agentproof/linked-system/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Igotchu – Catch auth, payment, and DB bugs in AI-built apps before prod",
+          "summary": "暂无摘要",
+          "source": "Abhi_1221",
+          "url": "https://github.com/abhijeeth12/igotchu",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+          "summary": "暂无摘要",
+          "source": "gargan",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "What It's Like to Be a Renter in America's Hottest Housing Market",
+          "summary": "暂无摘要",
+          "source": "petethomas",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/san-francisco-s-ai-fueled-boom-has-renters-facing-surge-pricing-buyouts",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Anthropic Wants to Own the Corporate AI Casino",
+          "summary": "暂无摘要",
+          "source": "moonypto",
+          "url": "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The case against a zero-sum AI race",
+          "summary": "暂无摘要",
+          "source": "girish_r",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+          "summary": "暂无摘要",
+          "source": "sonabinu",
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Agent Routines, a free library of 72 copy-paste AI agent routines",
+          "summary": "暂无摘要",
+          "source": "saikrishnau",
+          "url": "https://agentroutines.si/r",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+          "summary": "暂无摘要",
+          "source": "ycsr1349",
+          "url": "https://wanmint.com/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+          "summary": "暂无摘要",
+          "source": "LucastheDev",
+          "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Human babies are better than AI at learning language",
+          "summary": "暂无摘要",
+          "source": "billybuckwheat",
+          "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Reddit user: \"I don't think life is worth living if AI is going to stick around\"",
+          "summary": "暂无摘要",
+          "source": "AmbroseBierce",
+          "url": "https://www.reddit.com/r/antiai/comments/1yjcxpf/i_dont_think_life_is_worth_living_if_ai_is_going/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+          "summary": "暂无摘要",
+          "source": "kennethologist",
+          "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Uptime monitoring for AI features, not just status codes",
+          "summary": "暂无摘要",
+          "source": "eswar110",
+          "url": "https://spotdowntime.com",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Is Killing Capitalism. No",
+          "summary": "暂无摘要",
+          "source": "zrn900",
+          "url": "https://populartechnology.substack.com/p/ai-is-killing-capitalism-no-really",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+          "summary": "暂无摘要",
+          "source": "firesteelrain",
+          "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Effect",
+          "summary": "暂无摘要",
+          "source": "thunderbong",
+          "url": "https://en.wikipedia.org/wiki/AI_effect",
+          "time": "2026-12-13"
         }
       ]
     },
@@ -419,6 +832,146 @@
           "source": "Risto Uuk",
           "url": "https://artificialintelligenceact.eu/standard-setting-overview/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=standard-setting-overview",
           "time": "2022-12-16"
+        },
+        {
+          "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+          "summary": "暂无摘要",
+          "source": "ericwoodard",
+          "url": "https://snapshot.news/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Names (By Jochen Voss)",
+          "summary": "暂无摘要",
+          "source": "networked",
+          "url": "https://www.seehuhn.de/blog/ai-names/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Hacker Laws: Zawinski's Law",
+          "summary": "暂无摘要",
+          "source": "dwmkerr",
+          "url": "https://hackerlaws.dev/zawinskis-law",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+          "summary": "暂无摘要",
+          "source": "officialgovera",
+          "url": "https://aioceanblue.com/agentproof/linked-system/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Igotchu – Catch auth, payment, and DB bugs in AI-built apps before prod",
+          "summary": "暂无摘要",
+          "source": "Abhi_1221",
+          "url": "https://github.com/abhijeeth12/igotchu",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+          "summary": "暂无摘要",
+          "source": "gargan",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Anthropic Wants to Own the Corporate AI Casino",
+          "summary": "暂无摘要",
+          "source": "moonypto",
+          "url": "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The case against a zero-sum AI race",
+          "summary": "暂无摘要",
+          "source": "girish_r",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+          "summary": "暂无摘要",
+          "source": "sonabinu",
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Agent Routines, a free library of 72 copy-paste AI agent routines",
+          "summary": "暂无摘要",
+          "source": "saikrishnau",
+          "url": "https://agentroutines.si/r",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+          "summary": "暂无摘要",
+          "source": "ycsr1349",
+          "url": "https://wanmint.com/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+          "summary": "暂无摘要",
+          "source": "LucastheDev",
+          "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "US Government shutdown averted [video]",
+          "summary": "暂无摘要",
+          "source": "Bender",
+          "url": "https://www.youtube.com/watch?v=zHIC-e8Ba_g",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Human babies are better than AI at learning language",
+          "summary": "暂无摘要",
+          "source": "billybuckwheat",
+          "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Reddit user: \"I don't think life is worth living if AI is going to stick around\"",
+          "summary": "暂无摘要",
+          "source": "AmbroseBierce",
+          "url": "https://www.reddit.com/r/antiai/comments/1yjcxpf/i_dont_think_life_is_worth_living_if_ai_is_going/",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+          "summary": "暂无摘要",
+          "source": "kennethologist",
+          "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "Show HN: Uptime monitoring for AI features, not just status codes",
+          "summary": "暂无摘要",
+          "source": "eswar110",
+          "url": "https://spotdowntime.com",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Is Killing Capitalism. No",
+          "summary": "暂无摘要",
+          "source": "zrn900",
+          "url": "https://populartechnology.substack.com/p/ai-is-killing-capitalism-no-really",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+          "summary": "暂无摘要",
+          "source": "firesteelrain",
+          "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+          "time": "2026-12-13"
+        },
+        {
+          "title": "AI Effect",
+          "summary": "暂无摘要",
+          "source": "thunderbong",
+          "url": "https://en.wikipedia.org/wiki/AI_effect",
+          "time": "2026-12-13"
         },
         {
           "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
