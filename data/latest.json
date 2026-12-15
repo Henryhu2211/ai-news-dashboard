@@ -1,12 +1,19 @@
 {
-  "updateTime": "2026-12-14T08:49:06.178Z",
-  "date": "2026年12月14日 8时49分",
+  "updateTime": "2026-12-15T14:51:54.194Z",
+  "date": "2026年12月15日 14时51分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
+        {
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper a",
+          "source": "James O'Donnell",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "time": "2026-12-14"
+        },
         {
           "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
           "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove",
@@ -139,13 +146,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
           "time": "2026-11-18"
-        },
-        {
-          "title": "Put Gemini to work for you",
-          "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-          "time": "2026-11-17"
         }
       ]
     },
@@ -155,7 +155,21 @@
       "icon": "💼",
       "news": [
         {
-          "title": "Google may have paused its work with data labeling startup Mercor",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "source": "Sarah Perez",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "time": "2026-12-15"
+        },
+        {
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "summary": "Perplexity's pivot to enterprise AI is working.",
+          "source": "Russell Brandom",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "time": "2026-12-14"
+        },
+        {
+          "title": "Google may have paused its work with data-labeling startup Mercor",
           "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
           "source": "Anthony Ha",
           "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -167,174 +181,6 @@
           "source": "Tim De Chant",
           "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
           "time": "2026-12-11"
-        },
-        {
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-          "source": "Ivan Mehta",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-          "time": "2026-12-11"
-        },
-        {
-          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-          "source": "Sarah Perez",
-          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-          "time": "2026-12-10"
-        },
-        {
-          "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-          "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-          "source": "Reece Rogers",
-          "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-          "time": "2026-12-10"
-        },
-        {
-          "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-          "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-          "source": "Joel Khalili",
-          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-          "time": "2026-12-10"
-        },
-        {
-          "title": "Show HN: AI Talk Behind – Local break-room board where CLI AIs roast you",
-          "summary": "暂无摘要",
-          "source": "epoko77",
-          "url": "https://github.com/epoko77-ai/ai-talk-behind",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "South Korea to give all 51M citizens their own free homegrown AI agents tomorrow",
-          "summary": "暂无摘要",
-          "source": "hjun1052",
-          "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Show HN: Jiviq – AI customer support that answers from your own docs",
-          "summary": "暂无摘要",
-          "source": "AvinashMeru",
-          "url": "https://jiviq.com/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "The First Shared AI Drive (From OmnicommsAI)",
-          "summary": "暂无摘要",
-          "source": "ldubbceo",
-          "url": "https://omnicomms.ai/features/shared-ai-drive",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "AI keeps stranding hikers in the wilderness: 'Talk to a human'",
-          "summary": "暂无摘要",
-          "source": "beardyw",
-          "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "The Workers Teaching AI How to Run a Factory",
-          "summary": "暂无摘要",
-          "source": "thm",
-          "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "AI Makes You Lazy",
-          "summary": "暂无摘要",
-          "source": "visujosh",
-          "url": "https://sungatae.com/posts/december-thoughts/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Show HN: Compile a local AI model into one native executable",
-          "summary": "暂无摘要",
-          "source": "pierreneter",
-          "url": "https://github.com/p10node/aot-llm",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "WSJ: How AI is impacting Math 55 at Harvard",
-          "summary": "暂无摘要",
-          "source": "jeffhwang",
-          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
-          "summary": "暂无摘要",
-          "source": "blackasinc",
-          "url": "https://aslo.dev/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Show HN: AI Slop Machine, a satirical browser clicker game",
-          "summary": "暂无摘要",
-          "source": "atakmim",
-          "url": "https://ai-slop-machine.pages.dev/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Batman's theme AI generated video is dope as hell",
-          "summary": "暂无摘要",
-          "source": "ahmadhamza19",
-          "url": "https://www.youtube.com/watch?v=QtYaN5FlaOI",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Show HN: Planckstar Agents – memory for AI agents that you can open in 3D",
-          "summary": "暂无摘要",
-          "source": "mihistoria148",
-          "url": "https://agent.planckstar.com",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Building a personal AI pipeline to translate comics",
-          "summary": "暂无摘要",
-          "source": "jacklbk",
-          "url": "https://kana.haicon.moe/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "The pitfalls of autonomous AI scientists",
-          "summary": "暂无摘要",
-          "source": "latentframe",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Anthropic says 'we don't know how' AI models work",
-          "summary": "暂无摘要",
-          "source": "odig",
-          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "AI Broke Cybersecurity – Can It Fix It? [video]",
-          "summary": "暂无摘要",
-          "source": "mikkohypponen",
-          "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "India's AI boom runs through a strand of glass",
-          "summary": "暂无摘要",
-          "source": "asterickreads",
-          "url": "https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "Foomsday – 11 months until AI improvement becomes a chain reaction",
-          "summary": "暂无摘要",
-          "source": "mayosmith",
-          "url": "https://foomsday.com/",
-          "time": "2026-12-14"
-        },
-        {
-          "title": "A Brief History of Modern AI Systems",
-          "summary": "暂无摘要",
-          "source": "notfried",
-          "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
-          "time": "2026-12-14"
         }
       ]
     },
@@ -343,6 +189,13 @@
       "name": "商业应用",
       "icon": "💡",
       "news": [
+        {
+          "title": "We might be easier to clone than we think",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Bria",
+          "source": "James O'Donnell",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+          "time": "2026-12-14"
+        },
         {
           "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
           "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove",
@@ -356,20 +209,6 @@
           "source": "James O'Donnell",
           "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
           "time": "2026-12-07"
-        },
-        {
-          "title": "Building for two complementary modes of AI work",
-          "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer",
-          "source": "MIT Technology Review Insights",
-          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-          "time": "2026-12-03"
-        },
-        {
-          "title": "Securing the enterprise with AI detection and response",
-          "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and s",
-          "source": "MIT Technology Review Insights",
-          "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-          "time": "2026-12-01"
         }
       ]
     },
@@ -547,6 +386,20 @@
           "time": "2022-12-16"
         },
         {
+          "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+          "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+          "source": "Reece Rogers",
+          "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+          "time": "2026-12-15"
+        },
+        {
+          "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+          "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+          "source": "Garrett M. Graff",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+          "time": "2026-12-14"
+        },
+        {
           "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
           "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
           "source": "Reece Rogers",
@@ -559,34 +412,6 @@
           "source": "Louise Matsakis",
           "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
           "time": "2026-12-11"
-        },
-        {
-          "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-          "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-          "source": "Lauren Goode, Louise Matsakis",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-          "time": "2026-12-10"
-        },
-        {
-          "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-          "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-          "source": "Will Knight",
-          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-          "time": "2026-12-10"
-        },
-        {
-          "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-          "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-          "source": "Joel Khalili",
-          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-          "time": "2026-12-10"
-        },
-        {
-          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-          "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-          "source": "Caroline Haskins, Paresh Dave",
-          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-          "time": "2026-12-09"
         }
       ]
     }
