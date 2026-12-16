@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-15T14:51:54.194Z",
-  "date": "2026年12月15日 14时51分",
+  "updateTime": "2026-12-16T09:02:20.211Z",
+  "date": "2026年12月16日 9时2分",
   "categories": [
     {
       "id": "tech",
@@ -43,6 +43,27 @@
       "icon": "🏢",
       "news": [
         {
+          "title": "A more helpful creative agent in Google Flow",
+          "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "time": "2026-12-15"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "time": "2026-12-15"
+        },
+        {
+          "title": "How scientists really use AI, according to new data",
+          "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "time": "2026-12-15"
+        },
+        {
           "title": "New updates to SynthID Detector",
           "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
           "source": "Google AI Blog",
@@ -78,17 +99,17 @@
           "time": "2026-12-09"
         },
         {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "time": "2026-12-08"
-        },
-        {
           "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
           "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
           "source": "Google AI Blog",
           "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
           "time": "2026-12-08"
         },
         {
@@ -134,18 +155,144 @@
           "time": "2026-11-23"
         },
         {
-          "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-          "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-          "time": "2026-11-19"
+          "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+          "summary": "暂无摘要",
+          "source": "vlonemimi",
+          "url": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+          "time": "2026-12-16"
         },
         {
-          "title": "The Gemini app is now available on lower-memory Android devices.",
-          "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-          "time": "2026-11-18"
+          "title": "Trump expresses openness to holding AI guardrail talks but denies urgency for",
+          "summary": "暂无摘要",
+          "source": "gvieri",
+          "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Anthropic co-founder Jack Clark says the singularity has begun",
+          "summary": "暂无摘要",
+          "source": "sillyfluke",
+          "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "When Google's AI Told a Teen to Cut Off Her Parents",
+          "summary": "暂无摘要",
+          "source": "Brajeshwar",
+          "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Unfinished functionality in AI-generated websites",
+          "summary": "暂无摘要",
+          "source": "ramziss",
+          "url": "https://github.com/ramz1ss/GhostButton",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "OpenAI ends self-serve fine-tuning; fine-tuned GPT-4o and 4.1 stop on Jan 14",
+          "summary": "暂无摘要",
+          "source": "offbeatport",
+          "url": "https://developers.openai.com/api/docs/deprecations",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Vigilo: Cert-EU's open-source AI penetration testing too",
+          "summary": "暂无摘要",
+          "source": "ersinesen",
+          "url": "https://github.com/certeu/vigilo",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "OpenAI's Skydive could make computers easier for people with disabilities",
+          "summary": "暂无摘要",
+          "source": "martaibanez",
+          "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "FreeBSD recieves $450k to boost AI-assisted Vulnerability Discovery",
+          "summary": "暂无摘要",
+          "source": "aghuang",
+          "url": "https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "The Top 100 AI Papers in 2026 - alphaXiv",
+          "summary": "暂无摘要",
+          "source": "matt_d",
+          "url": "https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "AI agents are running into a busywork problem",
+          "summary": "暂无摘要",
+          "source": "rippeltippel",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "I asked AI to design a logo for my cafe",
+          "summary": "暂无摘要",
+          "source": "khet",
+          "url": "https://kumailht.com/i-asked-ai-to-design-a-logo-for-my-cafe/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
+          "summary": "暂无摘要",
+          "source": "lmc",
+          "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+          "summary": "暂无摘要",
+          "source": "pretext",
+          "url": "https://www.alphaxiv.org/abs/2612.23541",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
+          "summary": "暂无摘要",
+          "source": "pretext",
+          "url": "https://twitter.com/drfeifei/status/2132898744165392806",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "I am UltronAI new AI",
+          "summary": "暂无摘要",
+          "source": "Drfoxi",
+          "url": "https://ultronaifla.netlify.app",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Keel AI Safety Architecture for Agentic Systems",
+          "summary": "暂无摘要",
+          "source": "dstarin",
+          "url": "https://keel-safety.ai",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "RepoCard: AI-designed social previews for GitHub repos",
+          "summary": "暂无摘要",
+          "source": "nlch",
+          "url": "https://repocard.xyz/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "time": "2026-12-16"
         }
       ]
     },
@@ -154,6 +301,13 @@
       "name": "行业咨询",
       "icon": "💼",
       "news": [
+        {
+          "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "source": "Lucas Ropek",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "time": "2026-12-15"
+        },
         {
           "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
           "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
@@ -167,20 +321,6 @@
           "source": "Russell Brandom",
           "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
           "time": "2026-12-14"
-        },
-        {
-          "title": "Google may have paused its work with data-labeling startup Mercor",
-          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-          "source": "Anthony Ha",
-          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-          "time": "2026-12-12"
-        },
-        {
-          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-          "source": "Tim De Chant",
-          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-          "time": "2026-12-11"
         }
       ]
     },
