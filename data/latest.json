@@ -1,12 +1,19 @@
 {
-  "updateTime": "2026-12-16T09:02:20.211Z",
-  "date": "2026年12月16日 9时2分",
+  "updateTime": "2026-12-17T01:12:51.225Z",
+  "date": "2026年12月17日 1时12分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
+        {
+          "title": "Making data security an advantage in the AI era",
+          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
+          "source": "MIT Technology Review Insights",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "time": "2026-12-16"
+        },
         {
           "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
           "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper a",
@@ -27,13 +34,6 @@
           "source": "Amit Katwala",
           "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
           "time": "2026-12-08"
-        },
-        {
-          "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
-          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm",
-          "source": "Will Douglas Heaven",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-          "time": "2026-12-07"
         }
       ]
     },
@@ -99,17 +99,17 @@
           "time": "2026-12-09"
         },
         {
-          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-          "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "time": "2026-12-08"
-        },
-        {
           "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
           "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
           "source": "Google AI Blog",
           "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
           "time": "2026-12-08"
         },
         {
@@ -146,153 +146,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
           "time": "2026-11-24"
-        },
-        {
-          "title": "A more tailored Google Search that’s uniquely yours",
-          "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-          "time": "2026-11-23"
-        },
-        {
-          "title": "Cyberattacks are ravaging the world. And AI is just getting started",
-          "summary": "暂无摘要",
-          "source": "vlonemimi",
-          "url": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Trump expresses openness to holding AI guardrail talks but denies urgency for",
-          "summary": "暂无摘要",
-          "source": "gvieri",
-          "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Anthropic co-founder Jack Clark says the singularity has begun",
-          "summary": "暂无摘要",
-          "source": "sillyfluke",
-          "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "When Google's AI Told a Teen to Cut Off Her Parents",
-          "summary": "暂无摘要",
-          "source": "Brajeshwar",
-          "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Unfinished functionality in AI-generated websites",
-          "summary": "暂无摘要",
-          "source": "ramziss",
-          "url": "https://github.com/ramz1ss/GhostButton",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "OpenAI ends self-serve fine-tuning; fine-tuned GPT-4o and 4.1 stop on Jan 14",
-          "summary": "暂无摘要",
-          "source": "offbeatport",
-          "url": "https://developers.openai.com/api/docs/deprecations",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Vigilo: Cert-EU's open-source AI penetration testing too",
-          "summary": "暂无摘要",
-          "source": "ersinesen",
-          "url": "https://github.com/certeu/vigilo",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "OpenAI's Skydive could make computers easier for people with disabilities",
-          "summary": "暂无摘要",
-          "source": "martaibanez",
-          "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "FreeBSD recieves $450k to boost AI-assisted Vulnerability Discovery",
-          "summary": "暂无摘要",
-          "source": "aghuang",
-          "url": "https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "The Top 100 AI Papers in 2026 - alphaXiv",
-          "summary": "暂无摘要",
-          "source": "matt_d",
-          "url": "https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "AI agents are running into a busywork problem",
-          "summary": "暂无摘要",
-          "source": "rippeltippel",
-          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "I asked AI to design a logo for my cafe",
-          "summary": "暂无摘要",
-          "source": "khet",
-          "url": "https://kumailht.com/i-asked-ai-to-design-a-logo-for-my-cafe/",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
-          "summary": "暂无摘要",
-          "source": "lmc",
-          "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
-          "summary": "暂无摘要",
-          "source": "pretext",
-          "url": "https://www.alphaxiv.org/abs/2612.23541",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
-          "summary": "暂无摘要",
-          "source": "pretext",
-          "url": "https://twitter.com/drfeifei/status/2132898744165392806",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "I am UltronAI new AI",
-          "summary": "暂无摘要",
-          "source": "Drfoxi",
-          "url": "https://ultronaifla.netlify.app",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Keel AI Safety Architecture for Agentic Systems",
-          "summary": "暂无摘要",
-          "source": "dstarin",
-          "url": "https://keel-safety.ai",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "RepoCard: AI-designed social previews for GitHub repos",
-          "summary": "暂无摘要",
-          "source": "nlch",
-          "url": "https://repocard.xyz/",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
-          "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-          "time": "2026-12-16"
-        },
-        {
-          "title": "The Superpowers plugin is probably making your AI coding agent worse",
-          "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-          "time": "2026-12-16"
         }
       ]
     },
@@ -302,6 +155,27 @@
       "icon": "💼",
       "news": [
         {
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+          "source": "Lucas Ropek",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+          "source": "Russell Brandom",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+          "source": "Rebecca Bellan",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "time": "2026-12-16"
+        },
+        {
           "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
           "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
           "source": "Lucas Ropek",
@@ -309,18 +183,11 @@
           "time": "2026-12-15"
         },
         {
-          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-          "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-          "source": "Sarah Perez",
-          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-          "time": "2026-12-15"
-        },
-        {
-          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-          "summary": "Perplexity's pivot to enterprise AI is working.",
-          "source": "Russell Brandom",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-          "time": "2026-12-14"
+          "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+          "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+          "source": "Steven Levy",
+          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+          "time": "2026-12-16"
         }
       ]
     },
@@ -329,6 +196,20 @@
       "name": "商业应用",
       "icon": "💡",
       "news": [
+        {
+          "title": "Modernizing enterprise infrastructure for AI",
+          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
+          "source": "MIT Technology Review Insights",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "time": "2026-12-16"
+        },
+        {
+          "title": "Making data security an advantage in the AI era",
+          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
+          "source": "MIT Technology Review Insights",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "time": "2026-12-16"
+        },
         {
           "title": "We might be easier to clone than we think",
           "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Bria",
@@ -342,13 +223,6 @@
           "source": "Amit Katwala",
           "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
           "time": "2026-12-09"
-        },
-        {
-          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Cryptography—which hides sensitive data like bank informa",
-          "source": "James O'Donnell",
-          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-          "time": "2026-12-07"
         }
       ]
     },
@@ -545,13 +419,6 @@
           "source": "Reece Rogers",
           "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
           "time": "2026-12-13"
-        },
-        {
-          "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-          "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-          "source": "Louise Matsakis",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-          "time": "2026-12-11"
         }
       ]
     }
