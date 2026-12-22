@@ -1,12 +1,152 @@
 {
-  "updateTime": "2026-12-20T22:57:17.301Z",
-  "date": "2026年12月20日 22时57分",
+  "updateTime": "2026-12-22T01:55:58.540Z",
+  "date": "2026年12月22日 1时55分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
+        {
+          "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Apkudo raises $105M to track the history of used phones with AI",
+          "summary": "暂无摘要",
+          "source": "liamwhittaker",
+          "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "All in one Cybersecurity platform with AI Governance",
+          "summary": "暂无摘要",
+          "source": "kaleksa",
+          "url": "https://shadowspan.com",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Trmnl MCP server leaks password fields to AI agents",
+          "summary": "暂无摘要",
+          "source": "cfcfcf",
+          "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "summary": "暂无摘要",
+          "source": "pyxde",
+          "url": "https://ai-arena.dev",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "How HN: Aura – general rule-learning AI draws full-strength Stockfish 19",
+          "summary": "暂无摘要",
+          "source": "youngbryan97",
+          "url": "https://github.com/youngbryan97/aura",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "High-NA EUV: The Next Generation of AI Chipmaking Emerges",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "暂无摘要",
+          "source": "jonbaer",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "How AI is changing AI research",
+          "summary": "暂无摘要",
+          "source": "frabjoused",
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "summary": "暂无摘要",
+          "source": "frabjoused",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+          "summary": "暂无摘要",
+          "source": "lordamdal",
+          "url": "https://github.com/lordamdal/davinci3d",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "An AI Attacker needs less than 5 minutes to compromise a network",
+          "summary": "暂无摘要",
+          "source": "il",
+          "url": "https://www.cyberwarbench.com/#attackers",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "There Is No Winning in the AI Jobs Race",
+          "summary": "暂无摘要",
+          "source": "SamInTheShell",
+          "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Programming Language Popularity, Visualized as Gravity",
+          "summary": "暂无摘要",
+          "source": "lumpa",
+          "url": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic",
+          "summary": "暂无摘要",
+          "source": "ilamont",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Show HN: I built Taper, a parametric 3D modeling engine and language for agents",
+          "summary": "暂无摘要",
+          "source": "jacobokaitoi",
+          "url": "https://github.com/kaitoi-labs/taper",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "All 11 xAI co-founders have now reportedly left Elon Musk's AI company",
+          "summary": "暂无摘要",
+          "source": "mgh2",
+          "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "summary": "暂无摘要",
+          "source": "aburan28",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Aliens, AI, and Art (1997)",
+          "summary": "暂无摘要",
+          "source": "andsoitis",
+          "url": "https://www.esalen.org/podcasts/terence-mckenna-live-at-esalen-8-5-1997-aliens-ai-and-art#",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Psychedelics in the Age of Intelligent Machines (1999)",
+          "summary": "暂无摘要",
+          "source": "andsoitis",
+          "url": "https://www.organism.earth/library/document/psychedelics-in-the-age-of-intelligent-machines",
+          "time": "2026-12-21"
+        },
         {
           "title": "Making data security an advantage in the AI era",
           "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
@@ -35,6 +175,13 @@
       "name": "大厂动态",
       "icon": "🏢",
       "news": [
+        {
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "time": "2026-12-21"
+        },
         {
           "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
@@ -106,17 +253,17 @@
           "time": "2026-12-09"
         },
         {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "time": "2026-12-08"
-        },
-        {
           "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
           "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
           "source": "Google AI Blog",
           "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "time": "2026-12-08"
+        },
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
           "time": "2026-12-08"
         },
         {
@@ -125,13 +272,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
           "time": "2026-12-07"
-        },
-        {
-          "title": "The latest AI news we announced in November 2026",
-          "summary": "Here are Google’s latest AI updates from November 2026",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-          "time": "2026-12-03"
         }
       ]
     },
@@ -141,25 +281,11 @@
       "icon": "💼",
       "news": [
         {
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-          "source": "Jagmeet Singh",
-          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-          "time": "2026-12-18"
-        },
-        {
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-          "source": "Jagmeet Singh",
-          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-          "time": "2026-12-17"
-        },
-        {
-          "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-          "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-          "source": "Rebecca Bellan",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-          "time": "2026-12-17"
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "source": "Tim Fernholz",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "time": "2026-12-21"
         }
       ]
     },
@@ -168,6 +294,13 @@
       "name": "商业应用",
       "icon": "💡",
       "news": [
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientifi",
+          "source": "James O'Donnell",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "time": "2026-12-21"
+        },
         {
           "title": "These 10 charts show what changed in AI in 2026",
           "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At ",
@@ -379,6 +512,160 @@
           "time": "2022-12-16"
         },
         {
+          "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Apkudo raises $105M to track the history of used phones with AI",
+          "summary": "暂无摘要",
+          "source": "liamwhittaker",
+          "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "All in one Cybersecurity platform with AI Governance",
+          "summary": "暂无摘要",
+          "source": "kaleksa",
+          "url": "https://shadowspan.com",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Trmnl MCP server leaks password fields to AI agents",
+          "summary": "暂无摘要",
+          "source": "cfcfcf",
+          "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "summary": "暂无摘要",
+          "source": "pyxde",
+          "url": "https://ai-arena.dev",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "How HN: Aura – general rule-learning AI draws full-strength Stockfish 19",
+          "summary": "暂无摘要",
+          "source": "youngbryan97",
+          "url": "https://github.com/youngbryan97/aura",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "High-NA EUV: The Next Generation of AI Chipmaking Emerges",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "暂无摘要",
+          "source": "jonbaer",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "How AI is changing AI research",
+          "summary": "暂无摘要",
+          "source": "frabjoused",
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "summary": "暂无摘要",
+          "source": "frabjoused",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+          "summary": "暂无摘要",
+          "source": "lordamdal",
+          "url": "https://github.com/lordamdal/davinci3d",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "An AI Attacker needs less than 5 minutes to compromise a network",
+          "summary": "暂无摘要",
+          "source": "il",
+          "url": "https://www.cyberwarbench.com/#attackers",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "There Is No Winning in the AI Jobs Race",
+          "summary": "暂无摘要",
+          "source": "SamInTheShell",
+          "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic",
+          "summary": "暂无摘要",
+          "source": "ilamont",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "All 11 xAI co-founders have now reportedly left Elon Musk's AI company",
+          "summary": "暂无摘要",
+          "source": "mgh2",
+          "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "summary": "暂无摘要",
+          "source": "aburan28",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Aliens, AI, and Art (1997)",
+          "summary": "暂无摘要",
+          "source": "andsoitis",
+          "url": "https://www.esalen.org/podcasts/terence-mckenna-live-at-esalen-8-5-1997-aliens-ai-and-art#",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "CyberWarBench: AI Agents on Offense and Defense",
+          "summary": "暂无摘要",
+          "source": "omarsar",
+          "url": "https://www.cyberwarbench.com/",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "I built a tool to spawn a live AI clone of myself",
+          "summary": "暂无摘要",
+          "source": "EspressoGPT",
+          "url": "https://twitter.com/_dominikbraun/status/2135034929880691009",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "AI auditors will become new power brokers in 2027",
+          "summary": "暂无摘要",
+          "source": "onemoresoop",
+          "url": "https://www.reuters.com/commentary/breakingviews/ai-auditors-will-become-new-power-brokers-2027-2026-12-21/",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+          "source": "Paresh Dave",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "time": "2026-12-21"
+        },
+        {
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+          "source": "Will Knight",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "time": "2026-12-21"
+        },
+        {
           "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
           "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
           "source": "Lily Hay Newman, Matt Burgess",
@@ -398,13 +685,6 @@
           "source": "Lauren Goode",
           "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
           "time": "2026-12-18"
-        },
-        {
-          "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-          "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-          "source": "Joel Khalili",
-          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-          "time": "2026-12-17"
         }
       ]
     }
