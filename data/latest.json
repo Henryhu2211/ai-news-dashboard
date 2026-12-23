@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-22T01:55:58.540Z",
-  "date": "2026年12月22日 1时55分",
+  "updateTime": "2026-12-23T00:04:12.782Z",
+  "date": "2026年12月23日 0时4分",
   "categories": [
     {
       "id": "tech",
@@ -8,143 +8,157 @@
       "icon": "📰",
       "news": [
         {
-          "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
+          "title": "AmtPilot: AI Guide to German Administration",
           "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "source": "saeedmohh10",
+          "url": "https://github.com/saeed-mh/amt-pilot",
+          "time": "2026-12-23"
+        },
+        {
+          "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
+          "summary": "暂无摘要",
+          "source": "yildirim",
+          "url": "https://arena.salihy.com",
           "time": "2026-12-22"
         },
         {
-          "title": "Apkudo raises $105M to track the history of used phones with AI",
+          "title": "Show HN: Loopi, AI/Automation power tools for everyone",
           "summary": "暂无摘要",
-          "source": "liamwhittaker",
-          "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+          "source": "burgerzzz",
+          "url": "https://loopibot.com/",
           "time": "2026-12-22"
         },
         {
-          "title": "All in one Cybersecurity platform with AI Governance",
+          "title": "Investigating Pangram's false positives and building my own AI detector",
           "summary": "暂无摘要",
-          "source": "kaleksa",
-          "url": "https://shadowspan.com",
+          "source": "SupremumLimit",
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
           "time": "2026-12-22"
         },
         {
-          "title": "Trmnl MCP server leaks password fields to AI agents",
+          "title": "How to Tax the AI Economy",
           "summary": "暂无摘要",
-          "source": "cfcfcf",
-          "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents",
+          "source": "geox",
+          "url": "https://www.ippr.org/articles/how-to-tax-the-ai-economy",
           "time": "2026-12-22"
         },
         {
-          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+          "title": "How to Write a Year-in-Review Blog Post That Earns AI Citations (Not Just Pagev",
           "summary": "暂无摘要",
-          "source": "pyxde",
-          "url": "https://ai-arena.dev",
+          "source": "leandrosioannou",
+          "url": "https://getbloggable.com/blog/how-to-write-a-year-in-review-blog-post-that-earns-ai-citati",
           "time": "2026-12-22"
         },
         {
-          "title": "How HN: Aura – general rule-learning AI draws full-strength Stockfish 19",
+          "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
           "summary": "暂无摘要",
-          "source": "youngbryan97",
-          "url": "https://github.com/youngbryan97/aura",
+          "source": "legothief",
+          "url": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
           "time": "2026-12-22"
         },
         {
-          "title": "High-NA EUV: The Next Generation of AI Chipmaking Emerges",
+          "title": "Bloom: a (wip) design language for agentic development",
           "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+          "source": "matt_d",
+          "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Ask HN: With AI, are you still making traditional software?",
+          "summary": "暂无摘要",
+          "source": "amelius",
+          "url": "https://news.ycombinator.com/item?id=51014802",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Repository Intelligence – Architectural memory for AI coding agents",
+          "summary": "暂无摘要",
+          "source": "ShulabhB",
+          "url": "https://github.com/shulabhb/repository_intelligence",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+          "summary": "暂无摘要",
+          "source": "mococa",
+          "url": "https://silkcompute.com/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "A standard criterion for ranking cancer-vaccine targets made our scores worse",
+          "summary": "暂无摘要",
+          "source": "damienchapus",
+          "url": "https://complexity-lab.org/en/mot-clonalite.html",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Ask HN: Do you use AI to create personalized tools for your kid?",
+          "summary": "暂无摘要",
+          "source": "Liangxianzhe",
+          "url": "https://news.ycombinator.com/item?id=51014484",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+          "summary": "暂无摘要",
+          "source": "frozenseven",
+          "url": "https://arxiv.org/abs/2611.34703",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "The bursting of the AI bubble risks a generational shock for younger investors",
+          "summary": "暂无摘要",
+          "source": "pessimizer",
+          "url": "https://adamtooze.substack.com/p/chartbook-486-speedball-capitalism",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
+          "summary": "暂无摘要",
+          "source": "MedadNewman",
+          "url": "https://truediff.onetothousand.com",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Raschka launches Ahead of AI to Go podcast",
+          "summary": "暂无摘要",
+          "source": "myk-e",
+          "url": "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Tell HN: I'm done with AI Providers",
+          "summary": "暂无摘要",
+          "source": "iaw",
+          "url": "https://news.ycombinator.com/item?id=51014101",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "AI safety is the #1 problem that humanity needs to solve",
+          "summary": "暂无摘要",
+          "source": "tosh",
+          "url": "https://twitter.com/ScottWu46/status/2135434882679525673",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Making AI represent knowledge more accurately using less space",
+          "summary": "暂无摘要",
+          "source": "velmu",
+          "url": "https://arxiv.org/abs/2612.32595",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "AI in science: 5 existential questions, answered",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
+          "source": "Daniel Grushkin",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
           "time": "2026-12-22"
         },
         {
           "title": "Why biologists sense an AI reckoning ahead",
-          "summary": "暂无摘要",
-          "source": "jonbaer",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientifi",
+          "source": "James O'Donnell",
           "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "How AI is changing AI research",
-          "summary": "暂无摘要",
-          "source": "frabjoused",
-          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Piloting a speed limit on AI self-improvement",
-          "summary": "暂无摘要",
-          "source": "frabjoused",
-          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
-          "summary": "暂无摘要",
-          "source": "lordamdal",
-          "url": "https://github.com/lordamdal/davinci3d",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "An AI Attacker needs less than 5 minutes to compromise a network",
-          "summary": "暂无摘要",
-          "source": "il",
-          "url": "https://www.cyberwarbench.com/#attackers",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "There Is No Winning in the AI Jobs Race",
-          "summary": "暂无摘要",
-          "source": "SamInTheShell",
-          "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Programming Language Popularity, Visualized as Gravity",
-          "summary": "暂无摘要",
-          "source": "lumpa",
-          "url": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic",
-          "summary": "暂无摘要",
-          "source": "ilamont",
-          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Show HN: I built Taper, a parametric 3D modeling engine and language for agents",
-          "summary": "暂无摘要",
-          "source": "jacobokaitoi",
-          "url": "https://github.com/kaitoi-labs/taper",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "All 11 xAI co-founders have now reportedly left Elon Musk's AI company",
-          "summary": "暂无摘要",
-          "source": "mgh2",
-          "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-          "summary": "暂无摘要",
-          "source": "aburan28",
-          "url": "https://iacr.org/policy/ai_statement.html",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Aliens, AI, and Art (1997)",
-          "summary": "暂无摘要",
-          "source": "andsoitis",
-          "url": "https://www.esalen.org/podcasts/terence-mckenna-live-at-esalen-8-5-1997-aliens-ai-and-art#",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Psychedelics in the Age of Intelligent Machines (1999)",
-          "summary": "暂无摘要",
-          "source": "andsoitis",
-          "url": "https://www.organism.earth/library/document/psychedelics-in-the-age-of-intelligent-machines",
           "time": "2026-12-21"
         },
         {
@@ -160,13 +174,6 @@
           "source": "James O'Donnell",
           "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
           "time": "2026-12-14"
-        },
-        {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove",
-          "source": "Amit Katwala",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "time": "2026-12-09"
         }
       ]
     },
@@ -281,11 +288,158 @@
       "icon": "💼",
       "news": [
         {
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "source": "Sarah Perez",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "time": "2026-12-22"
+        },
+        {
           "title": "Earendil releases Pi Roam, an open source agentic operating system",
           "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
           "source": "Tim Fernholz",
           "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
           "time": "2026-12-21"
+        },
+        {
+          "title": "AI Is the New PC",
+          "summary": "暂无摘要",
+          "source": "azhenley",
+          "url": "https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/",
+          "time": "2026-12-23"
+        },
+        {
+          "title": "AmtPilot: AI Guide to German Administration",
+          "summary": "暂无摘要",
+          "source": "saeedmohh10",
+          "url": "https://github.com/saeed-mh/amt-pilot",
+          "time": "2026-12-23"
+        },
+        {
+          "title": "Congress Passes Funding to Help Protect Against Snap Theft",
+          "summary": "暂无摘要",
+          "source": "toomuchtodo",
+          "url": "https://www.propublica.org/article/congress-funding-snap-benefits-theft",
+          "time": "2026-12-23"
+        },
+        {
+          "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
+          "summary": "暂无摘要",
+          "source": "yildirim",
+          "url": "https://arena.salihy.com",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Show HN: Loopi, AI/Automation power tools for everyone",
+          "summary": "暂无摘要",
+          "source": "burgerzzz",
+          "url": "https://loopibot.com/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Investigating Pangram's false positives and building my own AI detector",
+          "summary": "暂无摘要",
+          "source": "SupremumLimit",
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "The job market in software infrastructure, 2026",
+          "summary": "暂无摘要",
+          "source": "zdw",
+          "url": "https://theconsensus.dev/p/2026/12/20/the-job-market-in-software-infrastructure.html",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "How to Tax the AI Economy",
+          "summary": "暂无摘要",
+          "source": "geox",
+          "url": "https://www.ippr.org/articles/how-to-tax-the-ai-economy",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "How to Write a Year-in-Review Blog Post That Earns AI Citations (Not Just Pagev",
+          "summary": "暂无摘要",
+          "source": "leandrosioannou",
+          "url": "https://getbloggable.com/blog/how-to-write-a-year-in-review-blog-post-that-earns-ai-citati",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
+          "summary": "暂无摘要",
+          "source": "legothief",
+          "url": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Ask HN: With AI, are you still making traditional software?",
+          "summary": "暂无摘要",
+          "source": "amelius",
+          "url": "https://news.ycombinator.com/item?id=51014802",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Repository Intelligence – Architectural memory for AI coding agents",
+          "summary": "暂无摘要",
+          "source": "ShulabhB",
+          "url": "https://github.com/shulabhb/repository_intelligence",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+          "summary": "暂无摘要",
+          "source": "mococa",
+          "url": "https://silkcompute.com/",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Ask HN: Do you use AI to create personalized tools for your kid?",
+          "summary": "暂无摘要",
+          "source": "Liangxianzhe",
+          "url": "https://news.ycombinator.com/item?id=51014484",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "The bursting of the AI bubble risks a generational shock for younger investors",
+          "summary": "暂无摘要",
+          "source": "pessimizer",
+          "url": "https://adamtooze.substack.com/p/chartbook-486-speedball-capitalism",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
+          "summary": "暂无摘要",
+          "source": "MedadNewman",
+          "url": "https://truediff.onetothousand.com",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Raschka launches Ahead of AI to Go podcast",
+          "summary": "暂无摘要",
+          "source": "myk-e",
+          "url": "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Tell HN: I'm done with AI Providers",
+          "summary": "暂无摘要",
+          "source": "iaw",
+          "url": "https://news.ycombinator.com/item?id=51014101",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "AI safety is the #1 problem that humanity needs to solve",
+          "summary": "暂无摘要",
+          "source": "tosh",
+          "url": "https://twitter.com/ScottWu46/status/2135434882679525673",
+          "time": "2026-12-22"
+        },
+        {
+          "title": "Making AI represent knowledge more accurately using less space",
+          "summary": "暂无摘要",
+          "source": "velmu",
+          "url": "https://arxiv.org/abs/2612.32595",
+          "time": "2026-12-22"
         }
       ]
     },
@@ -328,13 +482,6 @@
           "source": "James O'Donnell",
           "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
           "time": "2026-12-14"
-        },
-        {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove",
-          "source": "Amit Katwala",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "time": "2026-12-09"
         }
       ]
     },
@@ -512,144 +659,11 @@
           "time": "2022-12-16"
         },
         {
-          "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
-          "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+          "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+          "source": "Lily Hay Newman",
+          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
           "time": "2026-12-22"
-        },
-        {
-          "title": "Apkudo raises $105M to track the history of used phones with AI",
-          "summary": "暂无摘要",
-          "source": "liamwhittaker",
-          "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "All in one Cybersecurity platform with AI Governance",
-          "summary": "暂无摘要",
-          "source": "kaleksa",
-          "url": "https://shadowspan.com",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "Trmnl MCP server leaks password fields to AI agents",
-          "summary": "暂无摘要",
-          "source": "cfcfcf",
-          "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-          "summary": "暂无摘要",
-          "source": "pyxde",
-          "url": "https://ai-arena.dev",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "How HN: Aura – general rule-learning AI draws full-strength Stockfish 19",
-          "summary": "暂无摘要",
-          "source": "youngbryan97",
-          "url": "https://github.com/youngbryan97/aura",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "High-NA EUV: The Next Generation of AI Chipmaking Emerges",
-          "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "Why biologists sense an AI reckoning ahead",
-          "summary": "暂无摘要",
-          "source": "jonbaer",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "time": "2026-12-22"
-        },
-        {
-          "title": "How AI is changing AI research",
-          "summary": "暂无摘要",
-          "source": "frabjoused",
-          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Piloting a speed limit on AI self-improvement",
-          "summary": "暂无摘要",
-          "source": "frabjoused",
-          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
-          "summary": "暂无摘要",
-          "source": "lordamdal",
-          "url": "https://github.com/lordamdal/davinci3d",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "An AI Attacker needs less than 5 minutes to compromise a network",
-          "summary": "暂无摘要",
-          "source": "il",
-          "url": "https://www.cyberwarbench.com/#attackers",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "There Is No Winning in the AI Jobs Race",
-          "summary": "暂无摘要",
-          "source": "SamInTheShell",
-          "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic",
-          "summary": "暂无摘要",
-          "source": "ilamont",
-          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "All 11 xAI co-founders have now reportedly left Elon Musk's AI company",
-          "summary": "暂无摘要",
-          "source": "mgh2",
-          "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-          "summary": "暂无摘要",
-          "source": "aburan28",
-          "url": "https://iacr.org/policy/ai_statement.html",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "Aliens, AI, and Art (1997)",
-          "summary": "暂无摘要",
-          "source": "andsoitis",
-          "url": "https://www.esalen.org/podcasts/terence-mckenna-live-at-esalen-8-5-1997-aliens-ai-and-art#",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "CyberWarBench: AI Agents on Offense and Defense",
-          "summary": "暂无摘要",
-          "source": "omarsar",
-          "url": "https://www.cyberwarbench.com/",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "I built a tool to spawn a live AI clone of myself",
-          "summary": "暂无摘要",
-          "source": "EspressoGPT",
-          "url": "https://twitter.com/_dominikbraun/status/2135034929880691009",
-          "time": "2026-12-21"
-        },
-        {
-          "title": "AI auditors will become new power brokers in 2027",
-          "summary": "暂无摘要",
-          "source": "onemoresoop",
-          "url": "https://www.reuters.com/commentary/breakingviews/ai-auditors-will-become-new-power-brokers-2027-2026-12-21/",
-          "time": "2026-12-21"
         },
         {
           "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
@@ -678,13 +692,6 @@
           "source": "Jonathan Bratten",
           "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
           "time": "2026-12-19"
-        },
-        {
-          "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-          "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-          "source": "Lauren Goode",
-          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-          "time": "2026-12-18"
         }
       ]
     }
