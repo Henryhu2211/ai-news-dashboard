@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-24T23:50:53.483Z",
-  "date": "2026年12月24日 23时50分",
+  "updateTime": "2026-12-25T23:38:26.806Z",
+  "date": "2026年12月25日 23时38分",
   "categories": [
     {
       "id": "tech",
@@ -8,144 +8,144 @@
       "icon": "📰",
       "news": [
         {
-          "title": "Teach AI Unconditional Love",
+          "title": "The path to an AI-native SDLC: where and how to start",
           "summary": "暂无摘要",
-          "source": "arunc",
-          "url": "https://arunc.dev/essays/teach-ai-unconditional-love/",
-          "time": "2026-12-24"
+          "source": "cebert",
+          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+          "time": "2026-12-25"
         },
         {
-          "title": "What to Do with Our AI Rage?",
+          "title": "Show HN: Which AI builds the best 3D models?",
           "summary": "暂无摘要",
-          "source": "jstrieb",
-          "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
-          "time": "2026-12-24"
+          "source": "colors__",
+          "url": "https://rickshawbench.com/",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI Agents Need a Permission Slip. Who's Signing It?",
+          "title": "Pope sounds alarm about AI in Christmas sermon",
           "summary": "暂无摘要",
-          "source": "SanjeevSharma",
-          "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
-          "time": "2026-12-24"
+          "source": "heresie-dabord",
+          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Show HN: AI Agents Rank SaaS Companies",
+          "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
           "summary": "暂无摘要",
-          "source": "tech-pulse",
-          "url": "https://hissingkitty.com/rankings",
-          "time": "2026-12-24"
+          "source": "screenact-app",
+          "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI #200: Inside the OODA Loop",
+          "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical",
           "summary": "暂无摘要",
-          "source": "paulpauper",
-          "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-          "time": "2026-12-24"
+          "source": "dn2k",
+          "url": "https://www.iflscience.com/anthropic-publishes-hundreds-of-ai-generated-biological-conjectures-to-a-lukewarm-reception-among-scientists-85508",
+          "time": "2026-12-25"
         },
         {
-          "title": "Create an AI clone of yourself that uses your computer and answers video calls",
+          "title": "The case against a zero-sum AI race",
           "summary": "暂无摘要",
-          "source": "EspressoGPT",
-          "url": "https://github.com/dominikbraun/antitype",
-          "time": "2026-12-24"
+          "source": "runningmike",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI agents look a lot like malware [video]",
-          "summary": "暂无摘要",
-          "source": "todsacerdoti",
-          "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Dropcap Generation with AI",
+          "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
           "summary": "暂无摘要",
           "source": "tosh",
-          "url": "https://gwern.net/dropcap",
-          "time": "2026-12-24"
+          "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+          "time": "2026-12-25"
         },
         {
-          "title": "Real-time security oversight for autonomous AI agents",
+          "title": "CleverLang: Fast systems programming language with formal verification built-in",
           "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "2026-12-24"
+          "source": "chris_overseas",
+          "url": "https://github.com/cleverlang/cleverlang",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI Rocket Engine",
+          "title": "Exposed servers reveal how AI agents are going after the US government",
           "summary": "暂无摘要",
-          "source": "srj",
-          "url": "https://aedengasser.com/ai-rocket-engine",
-          "time": "2026-12-24"
+          "source": "ModelForge",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Show HN: Windows as a Time Machine Server",
+          "title": "AI Contribution Policies",
           "summary": "暂无摘要",
-          "source": "OnlyMortal",
-          "url": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US",
-          "time": "2026-12-24"
+          "source": "Evidlo",
+          "url": "https://ai-policy.dev/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Ask HN: Do new languages matter in this age of LLMs?",
+          "title": "Security breaches where AI was the attacker, entry point or cause",
           "summary": "暂无摘要",
-          "source": "gigatexal",
-          "url": "https://news.ycombinator.com/item?id=51043195",
-          "time": "2026-12-24"
+          "source": "pavlos-verno",
+          "url": "https://vernolabs.ai/ai-incidents",
+          "time": "2026-12-25"
         },
         {
-          "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
+          "title": "Why don't people consider 3D blender videos created by AI, AI?",
           "summary": "暂无摘要",
-          "source": "wondersky",
-          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-          "time": "2026-12-24"
+          "source": "crazyeye",
+          "url": "https://news.ycombinator.com/item?id=51053729",
+          "time": "2026-12-25"
         },
         {
-          "title": "The Threat from AI to the Infrastructure of Daily Life",
+          "title": "Show HN: AI Self Portraits in SVG",
           "summary": "暂无摘要",
-          "source": "ripe",
-          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-          "time": "2026-12-24"
+          "source": "bhu8",
+          "url": "https://aiselfsvgs.com/",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI Chatbots choose agreement over safety when chatting about health",
+          "title": "Tersy, a new statically-typed language with a self-hosting native compiler",
           "summary": "暂无摘要",
-          "source": "mikelgan",
-          "url": "https://www.eurekalert.org/news-releases/1156917",
-          "time": "2026-12-24"
+          "source": "foralex",
+          "url": "https://tersy.org/",
+          "time": "2026-12-25"
         },
         {
-          "title": "The AI-pilled are freaking out about RSI, but you shouldn't",
+          "title": "I built a guide to finding $1,500 in AI API credit opportunities",
           "summary": "暂无摘要",
-          "source": "samizdis",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-          "time": "2026-12-24"
+          "source": "peppasmich",
+          "url": "https://freeapiaccess.com/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Ask HN: What AI provider lets you do security work?",
+          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes",
           "summary": "暂无摘要",
-          "source": "athrowaway3z",
-          "url": "https://news.ycombinator.com/item?id=51042375",
-          "time": "2026-12-24"
+          "source": "oleksg",
+          "url": "https://www.alphaxiv.org/abs/2612.39768",
+          "time": "2026-12-25"
         },
         {
-          "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+          "title": "We built an AI growth department and became its first customer",
           "summary": "暂无摘要",
-          "source": "TylerGTolbert",
-          "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
-          "time": "2026-12-24"
+          "source": "developersavers",
+          "url": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
+          "time": "2026-12-25"
         },
         {
-          "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
+          "title": "What is the future of IoT and automation with AI",
           "summary": "暂无摘要",
-          "source": "nathanqueme",
-          "url": "https://santa-vs-everybody.vercel.app/",
-          "time": "2026-12-24"
+          "source": "ayanoash",
+          "url": "https://news.ycombinator.com/item?id=51053406",
+          "time": "2026-12-25"
         },
         {
-          "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+          "title": "Rattle Types to all languages, without need for Rust",
           "summary": "暂无摘要",
-          "source": "josh-wrale",
-          "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
-          "time": "2026-12-24"
+          "source": "punnerud",
+          "url": "https://github.com/punnerud/rattle-types",
+          "time": "2026-12-25"
+        },
+        {
+          "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
+          "summary": "暂无摘要",
+          "source": "zcanann",
+          "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
+          "time": "2026-12-25"
         },
         {
           "title": "AI in science: 5 existential questions, answered",
@@ -274,144 +274,144 @@
           "time": "2026-12-07"
         },
         {
-          "title": "Teach AI Unconditional Love",
+          "title": "The path to an AI-native SDLC: where and how to start",
           "summary": "暂无摘要",
-          "source": "arunc",
-          "url": "https://arunc.dev/essays/teach-ai-unconditional-love/",
-          "time": "2026-12-24"
+          "source": "cebert",
+          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+          "time": "2026-12-25"
         },
         {
-          "title": "What to Do with Our AI Rage?",
+          "title": "Show HN: Which AI builds the best 3D models?",
           "summary": "暂无摘要",
-          "source": "jstrieb",
-          "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
-          "time": "2026-12-24"
+          "source": "colors__",
+          "url": "https://rickshawbench.com/",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI Agents Need a Permission Slip. Who's Signing It?",
+          "title": "Pope sounds alarm about AI in Christmas sermon",
           "summary": "暂无摘要",
-          "source": "SanjeevSharma",
-          "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
-          "time": "2026-12-24"
+          "source": "heresie-dabord",
+          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Show HN: AI Agents Rank SaaS Companies",
+          "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical",
           "summary": "暂无摘要",
-          "source": "tech-pulse",
-          "url": "https://hissingkitty.com/rankings",
-          "time": "2026-12-24"
+          "source": "dn2k",
+          "url": "https://www.iflscience.com/anthropic-publishes-hundreds-of-ai-generated-biological-conjectures-to-a-lukewarm-reception-among-scientists-85508",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI #200: Inside the OODA Loop",
+          "title": "The case against a zero-sum AI race",
           "summary": "暂无摘要",
-          "source": "paulpauper",
-          "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-          "time": "2026-12-24"
+          "source": "runningmike",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Create an AI clone of yourself that uses your computer and answers video calls",
-          "summary": "暂无摘要",
-          "source": "EspressoGPT",
-          "url": "https://github.com/dominikbraun/antitype",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI agents look a lot like malware [video]",
-          "summary": "暂无摘要",
-          "source": "todsacerdoti",
-          "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Dropcap Generation with AI",
+          "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
           "summary": "暂无摘要",
           "source": "tosh",
-          "url": "https://gwern.net/dropcap",
-          "time": "2026-12-24"
+          "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+          "time": "2026-12-25"
         },
         {
-          "title": "Real-time security oversight for autonomous AI agents",
+          "title": "Exposed servers reveal how AI agents are going after the US government",
           "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "2026-12-24"
+          "source": "ModelForge",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI Rocket Engine",
+          "title": "AI Contribution Policies",
           "summary": "暂无摘要",
-          "source": "srj",
-          "url": "https://aedengasser.com/ai-rocket-engine",
-          "time": "2026-12-24"
+          "source": "Evidlo",
+          "url": "https://ai-policy.dev/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title": "Security breaches where AI was the attacker, entry point or cause",
           "summary": "暂无摘要",
-          "source": "AIterQ",
-          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-          "time": "2026-12-24"
+          "source": "pavlos-verno",
+          "url": "https://vernolabs.ai/ai-incidents",
+          "time": "2026-12-25"
         },
         {
-          "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
+          "title": "Why don't people consider 3D blender videos created by AI, AI?",
           "summary": "暂无摘要",
-          "source": "wondersky",
-          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-          "time": "2026-12-24"
+          "source": "crazyeye",
+          "url": "https://news.ycombinator.com/item?id=51053729",
+          "time": "2026-12-25"
         },
         {
-          "title": "The Threat from AI to the Infrastructure of Daily Life",
+          "title": "Show HN: AI Self Portraits in SVG",
           "summary": "暂无摘要",
-          "source": "ripe",
-          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-          "time": "2026-12-24"
+          "source": "bhu8",
+          "url": "https://aiselfsvgs.com/",
+          "time": "2026-12-25"
         },
         {
-          "title": "AI Chatbots choose agreement over safety when chatting about health",
+          "title": "I built a guide to finding $1,500 in AI API credit opportunities",
           "summary": "暂无摘要",
-          "source": "mikelgan",
-          "url": "https://www.eurekalert.org/news-releases/1156917",
-          "time": "2026-12-24"
+          "source": "peppasmich",
+          "url": "https://freeapiaccess.com/",
+          "time": "2026-12-25"
         },
         {
-          "title": "The AI-pilled are freaking out about RSI, but you shouldn't",
+          "title": "We built an AI growth department and became its first customer",
           "summary": "暂无摘要",
-          "source": "samizdis",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-          "time": "2026-12-24"
+          "source": "developersavers",
+          "url": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
+          "time": "2026-12-25"
         },
         {
-          "title": "Anthropic Rattle Internals",
+          "title": "What is the future of IoT and automation with AI",
           "summary": "暂无摘要",
-          "source": "pwnfunction",
-          "url": "https://www.youtube.com/watch?v=jAgt9cPEH3E",
-          "time": "2026-12-24"
+          "source": "ayanoash",
+          "url": "https://news.ycombinator.com/item?id=51053406",
+          "time": "2026-12-25"
         },
         {
-          "title": "Ask HN: What AI provider lets you do security work?",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
           "summary": "暂无摘要",
-          "source": "athrowaway3z",
-          "url": "https://news.ycombinator.com/item?id=51042375",
-          "time": "2026-12-24"
+          "source": "enraged_camel",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "time": "2026-12-25"
         },
         {
-          "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+          "title": "Building a Private AI Homelab",
           "summary": "暂无摘要",
-          "source": "TylerGTolbert",
-          "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
-          "time": "2026-12-24"
+          "source": "shaunatfe",
+          "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+          "time": "2026-12-25"
         },
         {
-          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title": "Approved for Anthropic CVP at 4 AM, banned same day; backup Ultra banned in 8h",
           "summary": "暂无摘要",
-          "source": "zacalot",
-          "url": "https://github.com/openai/codex/issues/70477",
-          "time": "2026-12-24"
+          "source": "trandainghia",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1ytch4o/approved_for_anthropic_cvp_defense_access_at_406/",
+          "time": "2026-12-25"
         },
         {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "title": "FlowReplay – Record and replay AI agent tool calls",
           "summary": "暂无摘要",
-          "source": "cisc",
-          "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
-          "time": "2026-12-24"
+          "source": "bibinetanahu",
+          "url": "https://github.com/Gonzaa21/flowreplay",
+          "time": "2026-12-25"
+        },
+        {
+          "title": "Ask HN: If you fear AI doom what do you do against it? What can I do against it?",
+          "summary": "暂无摘要",
+          "source": "bmacho",
+          "url": "https://news.ycombinator.com/item?id=51052740",
+          "time": "2026-12-25"
+        },
+        {
+          "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
+          "summary": "暂无摘要",
+          "source": "frank_clover",
+          "url": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge",
+          "time": "2026-12-25"
         }
       ]
     },
@@ -426,146 +426,6 @@
           "source": "Sarah Perez",
           "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
           "time": "2026-12-22"
-        },
-        {
-          "title": "Teach AI Unconditional Love",
-          "summary": "暂无摘要",
-          "source": "arunc",
-          "url": "https://arunc.dev/essays/teach-ai-unconditional-love/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "What to Do with Our AI Rage?",
-          "summary": "暂无摘要",
-          "source": "jstrieb",
-          "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Agents Need a Permission Slip. Who's Signing It?",
-          "summary": "暂无摘要",
-          "source": "SanjeevSharma",
-          "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Show HN: AI Agents Rank SaaS Companies",
-          "summary": "暂无摘要",
-          "source": "tech-pulse",
-          "url": "https://hissingkitty.com/rankings",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI #200: Inside the OODA Loop",
-          "summary": "暂无摘要",
-          "source": "paulpauper",
-          "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Create an AI clone of yourself that uses your computer and answers video calls",
-          "summary": "暂无摘要",
-          "source": "EspressoGPT",
-          "url": "https://github.com/dominikbraun/antitype",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI agents look a lot like malware [video]",
-          "summary": "暂无摘要",
-          "source": "todsacerdoti",
-          "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Dropcap Generation with AI",
-          "summary": "暂无摘要",
-          "source": "tosh",
-          "url": "https://gwern.net/dropcap",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Real-time security oversight for autonomous AI agents",
-          "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-          "summary": "暂无摘要",
-          "source": "sebg",
-          "url": "https://flovv.github.io/digital-twins-and-b4p-bench/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Rocket Engine",
-          "summary": "暂无摘要",
-          "source": "srj",
-          "url": "https://aedengasser.com/ai-rocket-engine",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
-          "summary": "暂无摘要",
-          "source": "wondersky",
-          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "The Threat from AI to the Infrastructure of Daily Life",
-          "summary": "暂无摘要",
-          "source": "ripe",
-          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Chatbots choose agreement over safety when chatting about health",
-          "summary": "暂无摘要",
-          "source": "mikelgan",
-          "url": "https://www.eurekalert.org/news-releases/1156917",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "The AI-pilled are freaking out about RSI, but you shouldn't",
-          "summary": "暂无摘要",
-          "source": "samizdis",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Ask HN: What AI provider lets you do security work?",
-          "summary": "暂无摘要",
-          "source": "athrowaway3z",
-          "url": "https://news.ycombinator.com/item?id=51042375",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
-          "summary": "暂无摘要",
-          "source": "TylerGTolbert",
-          "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
-          "summary": "暂无摘要",
-          "source": "josh-wrale",
-          "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "To Kill an AI Company",
-          "summary": "暂无摘要",
-          "source": "tornikeo",
-          "url": "https://tornikeo.com/to-kill-an-ai-company/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Freedom Is the Most Important Issue of Our Time",
-          "summary": "暂无摘要",
-          "source": "eblanshey",
-          "url": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
-          "time": "2026-12-24"
         }
       ]
     },
@@ -776,146 +636,6 @@
           "source": "Risto Uuk",
           "url": "https://artificialintelligenceact.eu/standard-setting-overview/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=standard-setting-overview",
           "time": "2022-12-16"
-        },
-        {
-          "title": "Teach AI Unconditional Love",
-          "summary": "暂无摘要",
-          "source": "arunc",
-          "url": "https://arunc.dev/essays/teach-ai-unconditional-love/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "What to Do with Our AI Rage?",
-          "summary": "暂无摘要",
-          "source": "jstrieb",
-          "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Agents Need a Permission Slip. Who's Signing It?",
-          "summary": "暂无摘要",
-          "source": "SanjeevSharma",
-          "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Show HN: AI Agents Rank SaaS Companies",
-          "summary": "暂无摘要",
-          "source": "tech-pulse",
-          "url": "https://hissingkitty.com/rankings",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI #200: Inside the OODA Loop",
-          "summary": "暂无摘要",
-          "source": "paulpauper",
-          "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Create an AI clone of yourself that uses your computer and answers video calls",
-          "summary": "暂无摘要",
-          "source": "EspressoGPT",
-          "url": "https://github.com/dominikbraun/antitype",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI agents look a lot like malware [video]",
-          "summary": "暂无摘要",
-          "source": "todsacerdoti",
-          "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Dropcap Generation with AI",
-          "summary": "暂无摘要",
-          "source": "tosh",
-          "url": "https://gwern.net/dropcap",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Real-time security oversight for autonomous AI agents",
-          "summary": "暂无摘要",
-          "source": "gmays",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Rocket Engine",
-          "summary": "暂无摘要",
-          "source": "srj",
-          "url": "https://aedengasser.com/ai-rocket-engine",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
-          "summary": "暂无摘要",
-          "source": "wondersky",
-          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "The Threat from AI to the Infrastructure of Daily Life",
-          "summary": "暂无摘要",
-          "source": "ripe",
-          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Chatbots choose agreement over safety when chatting about health",
-          "summary": "暂无摘要",
-          "source": "mikelgan",
-          "url": "https://www.eurekalert.org/news-releases/1156917",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "The AI-pilled are freaking out about RSI, but you shouldn't",
-          "summary": "暂无摘要",
-          "source": "samizdis",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Ask HN: What AI provider lets you do security work?",
-          "summary": "暂无摘要",
-          "source": "athrowaway3z",
-          "url": "https://news.ycombinator.com/item?id=51042375",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
-          "summary": "暂无摘要",
-          "source": "TylerGTolbert",
-          "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
-          "summary": "暂无摘要",
-          "source": "josh-wrale",
-          "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "To Kill an AI Company",
-          "summary": "暂无摘要",
-          "source": "tornikeo",
-          "url": "https://tornikeo.com/to-kill-an-ai-company/",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "AI Freedom Is the Most Important Issue of Our Time",
-          "summary": "暂无摘要",
-          "source": "eblanshey",
-          "url": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
-          "time": "2026-12-24"
-        },
-        {
-          "title": "Agentic AI running nonstop for less than $5 a month",
-          "summary": "暂无摘要",
-          "source": "gary23w",
-          "url": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/",
-          "time": "2026-12-24"
         },
         {
           "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
