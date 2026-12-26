@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-25T23:38:26.806Z",
-  "date": "2026年12月25日 23时38分",
+  "updateTime": "2026-12-26T23:14:32.403Z",
+  "date": "2026年12月26日 23时14分",
   "categories": [
     {
       "id": "tech",
@@ -8,144 +8,144 @@
       "icon": "📰",
       "news": [
         {
-          "title": "The path to an AI-native SDLC: where and how to start",
+          "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
           "summary": "暂无摘要",
-          "source": "cebert",
-          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-          "time": "2026-12-25"
+          "source": "gmays",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+          "time": "2026-12-26"
         },
         {
-          "title": "Show HN: Which AI builds the best 3D models?",
+          "title": "Can AI Do Your Taxes? Not Quite Yet",
           "summary": "暂无摘要",
-          "source": "colors__",
-          "url": "https://rickshawbench.com/",
-          "time": "2026-12-25"
+          "source": "atcole",
+          "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+          "time": "2026-12-26"
         },
         {
-          "title": "Pope sounds alarm about AI in Christmas sermon",
+          "title": "Generative AI, 9 years ago",
           "summary": "暂无摘要",
-          "source": "heresie-dabord",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
-          "time": "2026-12-25"
+          "source": "frag",
+          "url": "https://www.youtube.com/watch?v=ECtdDr007Ao",
+          "time": "2026-12-26"
         },
         {
-          "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+          "title": "What 25,000 visiters taught an 80-year-old about building with AI",
           "summary": "暂无摘要",
-          "source": "screenact-app",
-          "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
-          "time": "2026-12-25"
+          "source": "pmandelstein",
+          "url": "https://wisdomtable.ai/story.html",
+          "time": "2026-12-26"
         },
         {
-          "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical",
+          "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
           "summary": "暂无摘要",
-          "source": "dn2k",
-          "url": "https://www.iflscience.com/anthropic-publishes-hundreds-of-ai-generated-biological-conjectures-to-a-lukewarm-reception-among-scientists-85508",
-          "time": "2026-12-25"
+          "source": "addisonhuddy",
+          "url": "https://github.com/addisonhuddy/kite",
+          "time": "2026-12-26"
         },
         {
-          "title": "The case against a zero-sum AI race",
+          "title": "Interview with Depressed AI PM 2026",
           "summary": "暂无摘要",
-          "source": "runningmike",
-          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
-          "time": "2026-12-25"
+          "source": "Betelbuddy",
+          "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+          "time": "2026-12-26"
         },
         {
-          "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+          "title": "How Coding with AI Made Me a Dumber Software Engineer",
           "summary": "暂无摘要",
-          "source": "tosh",
-          "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-          "time": "2026-12-25"
+          "source": "piorus",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "time": "2026-12-26"
         },
         {
-          "title": "CleverLang: Fast systems programming language with formal verification built-in",
+          "title": "Shot in Training to Sovereign Defense AI [video]",
           "summary": "暂无摘要",
-          "source": "chris_overseas",
-          "url": "https://github.com/cleverlang/cleverlang",
-          "time": "2026-12-25"
+          "source": "ClearwayLaw",
+          "url": "https://www.youtube.com/watch?v=dtqK4oeLp70",
+          "time": "2026-12-26"
         },
         {
-          "title": "Exposed servers reveal how AI agents are going after the US government",
+          "title": "South Korea says AI hack exposes data of 860k travelers",
           "summary": "暂无摘要",
-          "source": "ModelForge",
-          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-          "time": "2026-12-25"
+          "source": "deroe",
+          "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+          "time": "2026-12-26"
         },
         {
-          "title": "AI Contribution Policies",
+          "title": "Why I'm writing my game engine by hand (no AI)",
           "summary": "暂无摘要",
-          "source": "Evidlo",
-          "url": "https://ai-policy.dev/",
-          "time": "2026-12-25"
+          "source": "rjinman",
+          "url": "https://deadbeef.io/why_im_writing_my_engine_by_hand",
+          "time": "2026-12-26"
         },
         {
-          "title": "Security breaches where AI was the attacker, entry point or cause",
+          "title": "A deep dive into the Blood programming language",
           "summary": "暂无摘要",
-          "source": "pavlos-verno",
-          "url": "https://vernolabs.ai/ai-incidents",
-          "time": "2026-12-25"
+          "source": "motownphilly",
+          "url": "https://flaviocopes.com/blood/",
+          "time": "2026-12-26"
         },
         {
-          "title": "Why don't people consider 3D blender videos created by AI, AI?",
+          "title": "AI Videos are just like Six Seven",
           "summary": "暂无摘要",
-          "source": "crazyeye",
-          "url": "https://news.ycombinator.com/item?id=51053729",
-          "time": "2026-12-25"
+          "source": "firefoxd",
+          "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
+          "time": "2026-12-26"
         },
         {
-          "title": "Show HN: AI Self Portraits in SVG",
+          "title": "CMU 10-411: Compilers for Machine Learning",
           "summary": "暂无摘要",
-          "source": "bhu8",
-          "url": "https://aiselfsvgs.com/",
-          "time": "2026-12-25"
+          "source": "azhenley",
+          "url": "https://10-411.com/",
+          "time": "2026-12-26"
         },
         {
-          "title": "Tersy, a new statically-typed language with a self-hosting native compiler",
+          "title": "Does your AI agent need a memory product? I checked 124 agents",
           "summary": "暂无摘要",
-          "source": "foralex",
-          "url": "https://tersy.org/",
-          "time": "2026-12-25"
+          "source": "sankeerthan",
+          "url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
+          "time": "2026-12-26"
         },
         {
-          "title": "I built a guide to finding $1,500 in AI API credit opportunities",
+          "title": "What I learned about using AI to create a music video",
           "summary": "暂无摘要",
-          "source": "peppasmich",
-          "url": "https://freeapiaccess.com/",
-          "time": "2026-12-25"
+          "source": "dnlosx",
+          "url": "https://projectnoumenon.substack.com/p/how-the-last-invention-was-made",
+          "time": "2026-12-26"
         },
         {
-          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes",
+          "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
           "summary": "暂无摘要",
-          "source": "oleksg",
-          "url": "https://www.alphaxiv.org/abs/2612.39768",
-          "time": "2026-12-25"
+          "source": "amichail",
+          "url": "https://news.ycombinator.com/item?id=51066065",
+          "time": "2026-12-26"
         },
         {
-          "title": "We built an AI growth department and became its first customer",
+          "title": "Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]",
           "summary": "暂无摘要",
-          "source": "developersavers",
-          "url": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
-          "time": "2026-12-25"
+          "source": "sbuttgereit",
+          "url": "https://www.youtube.com/watch?v=H4dNfIoryUg",
+          "time": "2026-12-26"
         },
         {
-          "title": "What is the future of IoT and automation with AI",
+          "title": "Meredith Whittaker on agentic AI and Recall [video]",
           "summary": "暂无摘要",
-          "source": "ayanoash",
-          "url": "https://news.ycombinator.com/item?id=51053406",
-          "time": "2026-12-25"
+          "source": "pier25",
+          "url": "https://www.youtube.com/watch?v=p4rUYLLn2qs",
+          "time": "2026-12-26"
         },
         {
-          "title": "Rattle Types to all languages, without need for Rust",
+          "title": "Why biology won't fall to AI the way math did",
           "summary": "暂无摘要",
-          "source": "punnerud",
-          "url": "https://github.com/punnerud/rattle-types",
-          "time": "2026-12-25"
+          "source": "riskcomplex",
+          "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+          "time": "2026-12-26"
         },
         {
-          "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
+          "title": "Luce v0.1.1: Self-hosted native x86-64 systems language and compiler",
           "summary": "暂无摘要",
-          "source": "zcanann",
-          "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
-          "time": "2026-12-25"
+          "source": "Soridia",
+          "url": "https://github.com/SoridiaAI/luce",
+          "time": "2026-12-26"
         },
         {
           "title": "AI in science: 5 existential questions, answered",
@@ -272,146 +272,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
           "time": "2026-12-07"
-        },
-        {
-          "title": "The path to an AI-native SDLC: where and how to start",
-          "summary": "暂无摘要",
-          "source": "cebert",
-          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Show HN: Which AI builds the best 3D models?",
-          "summary": "暂无摘要",
-          "source": "colors__",
-          "url": "https://rickshawbench.com/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Pope sounds alarm about AI in Christmas sermon",
-          "summary": "暂无摘要",
-          "source": "heresie-dabord",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Anthropic's AI Generates Biology Ideas, but Scientists Are Skeptical",
-          "summary": "暂无摘要",
-          "source": "dn2k",
-          "url": "https://www.iflscience.com/anthropic-publishes-hundreds-of-ai-generated-biological-conjectures-to-a-lukewarm-reception-among-scientists-85508",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "The case against a zero-sum AI race",
-          "summary": "暂无摘要",
-          "source": "runningmike",
-          "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-          "summary": "暂无摘要",
-          "source": "tosh",
-          "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Exposed servers reveal how AI agents are going after the US government",
-          "summary": "暂无摘要",
-          "source": "ModelForge",
-          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "AI Contribution Policies",
-          "summary": "暂无摘要",
-          "source": "Evidlo",
-          "url": "https://ai-policy.dev/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Security breaches where AI was the attacker, entry point or cause",
-          "summary": "暂无摘要",
-          "source": "pavlos-verno",
-          "url": "https://vernolabs.ai/ai-incidents",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Why don't people consider 3D blender videos created by AI, AI?",
-          "summary": "暂无摘要",
-          "source": "crazyeye",
-          "url": "https://news.ycombinator.com/item?id=51053729",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Show HN: AI Self Portraits in SVG",
-          "summary": "暂无摘要",
-          "source": "bhu8",
-          "url": "https://aiselfsvgs.com/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "I built a guide to finding $1,500 in AI API credit opportunities",
-          "summary": "暂无摘要",
-          "source": "peppasmich",
-          "url": "https://freeapiaccess.com/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "We built an AI growth department and became its first customer",
-          "summary": "暂无摘要",
-          "source": "developersavers",
-          "url": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "What is the future of IoT and automation with AI",
-          "summary": "暂无摘要",
-          "source": "ayanoash",
-          "url": "https://news.ycombinator.com/item?id=51053406",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "summary": "暂无摘要",
-          "source": "enraged_camel",
-          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Building a Private AI Homelab",
-          "summary": "暂无摘要",
-          "source": "shaunatfe",
-          "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Approved for Anthropic CVP at 4 AM, banned same day; backup Ultra banned in 8h",
-          "summary": "暂无摘要",
-          "source": "trandainghia",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1ytch4o/approved_for_anthropic_cvp_defense_access_at_406/",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "FlowReplay – Record and replay AI agent tool calls",
-          "summary": "暂无摘要",
-          "source": "bibinetanahu",
-          "url": "https://github.com/Gonzaa21/flowreplay",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Ask HN: If you fear AI doom what do you do against it? What can I do against it?",
-          "summary": "暂无摘要",
-          "source": "bmacho",
-          "url": "https://news.ycombinator.com/item?id=51052740",
-          "time": "2026-12-25"
-        },
-        {
-          "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
-          "summary": "暂无摘要",
-          "source": "frank_clover",
-          "url": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge",
-          "time": "2026-12-25"
         }
       ]
     },
@@ -420,6 +280,13 @@
       "name": "行业咨询",
       "icon": "💼",
       "news": [
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+          "source": "Anthony Ha",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "time": "2026-12-26"
+        },
         {
           "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
           "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
@@ -636,6 +503,153 @@
           "source": "Risto Uuk",
           "url": "https://artificialintelligenceact.eu/standard-setting-overview/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=standard-setting-overview",
           "time": "2022-12-16"
+        },
+        {
+          "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Can AI Do Your Taxes? Not Quite Yet",
+          "summary": "暂无摘要",
+          "source": "atcole",
+          "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Generative AI, 9 years ago",
+          "summary": "暂无摘要",
+          "source": "frag",
+          "url": "https://www.youtube.com/watch?v=ECtdDr007Ao",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "What 25,000 visiters taught an 80-year-old about building with AI",
+          "summary": "暂无摘要",
+          "source": "pmandelstein",
+          "url": "https://wisdomtable.ai/story.html",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+          "summary": "暂无摘要",
+          "source": "addisonhuddy",
+          "url": "https://github.com/addisonhuddy/kite",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Interview with Depressed AI PM 2026",
+          "summary": "暂无摘要",
+          "source": "Betelbuddy",
+          "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "How Coding with AI Made Me a Dumber Software Engineer",
+          "summary": "暂无摘要",
+          "source": "piorus",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Shot in Training to Sovereign Defense AI [video]",
+          "summary": "暂无摘要",
+          "source": "ClearwayLaw",
+          "url": "https://www.youtube.com/watch?v=dtqK4oeLp70",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "South Korea says AI hack exposes data of 860k travelers",
+          "summary": "暂无摘要",
+          "source": "deroe",
+          "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Why I'm writing my game engine by hand (no AI)",
+          "summary": "暂无摘要",
+          "source": "rjinman",
+          "url": "https://deadbeef.io/why_im_writing_my_engine_by_hand",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "AI Videos are just like Six Seven",
+          "summary": "暂无摘要",
+          "source": "firefoxd",
+          "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Does your AI agent need a memory product? I checked 124 agents",
+          "summary": "暂无摘要",
+          "source": "sankeerthan",
+          "url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "What I learned about using AI to create a music video",
+          "summary": "暂无摘要",
+          "source": "dnlosx",
+          "url": "https://projectnoumenon.substack.com/p/how-the-last-invention-was-made",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+          "summary": "暂无摘要",
+          "source": "amichail",
+          "url": "https://news.ycombinator.com/item?id=51066065",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]",
+          "summary": "暂无摘要",
+          "source": "sbuttgereit",
+          "url": "https://www.youtube.com/watch?v=H4dNfIoryUg",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Meredith Whittaker on agentic AI and Recall [video]",
+          "summary": "暂无摘要",
+          "source": "pier25",
+          "url": "https://www.youtube.com/watch?v=p4rUYLLn2qs",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Why biology won't fall to AI the way math did",
+          "summary": "暂无摘要",
+          "source": "riskcomplex",
+          "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Every AI Tool You Need in 2027",
+          "summary": "暂无摘要",
+          "source": "mahirsaid",
+          "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
+          "summary": "暂无摘要",
+          "source": "dougcalobrisi",
+          "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
+          "time": "2026-12-26"
+        },
+        {
+          "title": "You’ll Need to Update Your Phone More Often Now",
+          "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+          "source": "Kate O'Flaherty",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "time": "2026-12-26"
         },
         {
           "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
