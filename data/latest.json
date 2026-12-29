@@ -1,152 +1,12 @@
 {
-  "updateTime": "2026-12-27T23:23:48.420Z",
-  "date": "2026年12月27日 23时23分",
+  "updateTime": "2026-12-29T02:42:07.462Z",
+  "date": "2026年12月29日 2时42分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "summary": "暂无摘要",
-          "source": "olalonde",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Can AI help identify anonymous 18th-century classical music?",
-          "summary": "暂无摘要",
-          "source": "tannhauser23",
-          "url": "https://franklee.me/writing/identifying-anonymous-18th-century-music",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Show HN: YOLO Programming Language",
-          "summary": "暂无摘要",
-          "source": "ziolko",
-          "url": "https://ziolko.github.io/yolo/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Ask HN: How do I get a project noticed in the AI slop era?",
-          "summary": "暂无摘要",
-          "source": "pebblestone",
-          "url": "https://news.ycombinator.com/item?id=51078968",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "My framework for AI-free game dev",
-          "summary": "暂无摘要",
-          "source": "JayOtter",
-          "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "summary": "暂无摘要",
-          "source": "malshe",
-          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Mistral Discovery Launches as Open AI Science Research Team",
-          "summary": "暂无摘要",
-          "source": "Purplestein",
-          "url": "https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Fed up of the anti-AI witch hunt",
-          "summary": "暂无摘要",
-          "source": "worik",
-          "url": "https://whynothugo.nl/journal/2026/12/26/fed-up-of-the-anti-ai-witch-hunt/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "AI agent automated low commission delivery app",
-          "summary": "暂无摘要",
-          "source": "ersenanavatan",
-          "url": "https://fairforkai.com",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "US AI Compute to More Than Quintuple by 2028",
-          "summary": "暂无摘要",
-          "source": "toomuchtodo",
-          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "EU refuses to surrender frontier AI race to US and China",
-          "summary": "暂无摘要",
-          "source": "abracadabrapouf",
-          "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Kolay – A programming language built more for models than people",
-          "summary": "暂无摘要",
-          "source": "ademcck",
-          "url": "https://news.ycombinator.com/item?id=51078272",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Dolphin Emulator on their AI policy",
-          "summary": "暂无摘要",
-          "source": "redox99",
-          "url": "https://bsky.app/profile/dolphin-emu.org/post/3n5ibejmgbs27",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "The AI coding spectrum: 100 programmers and tech leaders, 7 positions",
-          "summary": "暂无摘要",
-          "source": "haktan",
-          "url": "https://haktandilber.github.io/ai-coding-spectrum-7-positions/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Congress \"can't keep up\" with all the AI bills",
-          "summary": "暂无摘要",
-          "source": "usernomdeguerre",
-          "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Show HN: NoriSynth – 124 browser synths and drum machines with the Web Audio API",
-          "summary": "暂无摘要",
-          "source": "defactopeace",
-          "url": "https://synth.noribench.com/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Who are programming languages for now?",
-          "summary": "暂无摘要",
-          "source": "carltonupp",
-          "url": "https://forwardlyannoyed.substack.com/p/who-are-programming-languages-for",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Who does your AI serve?",
-          "summary": "暂无摘要",
-          "source": "thejash",
-          "url": "https://ideas.imbue.com/p/who-does-your-ai-serve",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "OpenCores a small AI model with RSI that lives on your computer",
-          "summary": "暂无摘要",
-          "source": "Bluestein",
-          "url": "https://www.opencores.ai/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "The Fault Lines Under the AI Boom",
-          "summary": "暂无摘要",
-          "source": "gagan2020",
-          "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-          "time": "2026-12-27"
-        },
         {
           "title": "AI in science: 5 existential questions, answered",
           "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
@@ -175,6 +35,13 @@
       "name": "大厂动态",
       "icon": "🏢",
       "news": [
+        {
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "time": "2026-12-28"
+        },
         {
           "title": "70 of our most helpful tips and prompts of 2026",
           "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
@@ -272,146 +139,6 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
           "time": "2026-12-07"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "summary": "暂无摘要",
-          "source": "olalonde",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-          "summary": "暂无摘要",
-          "source": "rot33",
-          "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Accused Pirate Refuses $5,750 FlavaWorks Settlement, Fights Google Subpoena",
-          "summary": "暂无摘要",
-          "source": "gslin",
-          "url": "https://torrentfreak.com/accused-pirate-refuses-5750-flavaworks-settlement-fights-google-subpoena/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Can AI help identify anonymous 18th-century classical music?",
-          "summary": "暂无摘要",
-          "source": "tannhauser23",
-          "url": "https://franklee.me/writing/identifying-anonymous-18th-century-music",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Ask HN: How do I get a project noticed in the AI slop era?",
-          "summary": "暂无摘要",
-          "source": "pebblestone",
-          "url": "https://news.ycombinator.com/item?id=51078968",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "My framework for AI-free game dev",
-          "summary": "暂无摘要",
-          "source": "JayOtter",
-          "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "summary": "暂无摘要",
-          "source": "malshe",
-          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Mistral Discovery Launches as Open AI Science Research Team",
-          "summary": "暂无摘要",
-          "source": "Purplestein",
-          "url": "https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Fed up of the anti-AI witch hunt",
-          "summary": "暂无摘要",
-          "source": "worik",
-          "url": "https://whynothugo.nl/journal/2026/12/26/fed-up-of-the-anti-ai-witch-hunt/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "AI agent automated low commission delivery app",
-          "summary": "暂无摘要",
-          "source": "ersenanavatan",
-          "url": "https://fairforkai.com",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "US AI Compute to More Than Quintuple by 2028",
-          "summary": "暂无摘要",
-          "source": "toomuchtodo",
-          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "EU refuses to surrender frontier AI race to US and China",
-          "summary": "暂无摘要",
-          "source": "abracadabrapouf",
-          "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Dolphin Emulator on their AI policy",
-          "summary": "暂无摘要",
-          "source": "redox99",
-          "url": "https://bsky.app/profile/dolphin-emu.org/post/3n5ibejmgbs27",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "The AI coding spectrum: 100 programmers and tech leaders, 7 positions",
-          "summary": "暂无摘要",
-          "source": "haktan",
-          "url": "https://haktandilber.github.io/ai-coding-spectrum-7-positions/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Congress \"can't keep up\" with all the AI bills",
-          "summary": "暂无摘要",
-          "source": "usernomdeguerre",
-          "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Who does your AI serve?",
-          "summary": "暂无摘要",
-          "source": "thejash",
-          "url": "https://ideas.imbue.com/p/who-does-your-ai-serve",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "OpenCores a small AI model with RSI that lives on your computer",
-          "summary": "暂无摘要",
-          "source": "Bluestein",
-          "url": "https://www.opencores.ai/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "The Fault Lines Under the AI Boom",
-          "summary": "暂无摘要",
-          "source": "gagan2020",
-          "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "AI agents struggle to adapt in conversation",
-          "summary": "暂无摘要",
-          "source": "DeepLogin",
-          "url": "https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation",
-          "time": "2026-12-27"
-        },
-        {
-          "title": "Sentiment toward every AI lab except Google got worse over 3 years",
-          "summary": "暂无摘要",
-          "source": "ida-silver",
-          "url": "https://talk.safron.io/#labs",
-          "time": "2026-12-27"
         }
       ]
     },
@@ -421,6 +148,13 @@
       "icon": "💼",
       "news": [
         {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "source": "Rebecca Bellan",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "time": "2026-12-28"
+        },
+        {
           "title": "Asia-Pacific ends 2026 on high cyber alert",
           "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
           "source": "Kate Park",
@@ -429,7 +163,7 @@
         },
         {
           "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+          "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
           "source": "Anthony Ha",
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "time": "2026-12-26"
@@ -671,13 +405,6 @@
           "source": "Isabella Ward",
           "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
           "time": "2026-12-23"
-        },
-        {
-          "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-          "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-          "source": "Lily Hay Newman",
-          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-          "time": "2026-12-22"
         }
       ]
     }
