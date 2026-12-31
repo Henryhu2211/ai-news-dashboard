@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-30T01:00:22.668Z",
-  "date": "2026年12月30日 1时0分",
+  "updateTime": "2026-12-31T00:44:26.439Z",
+  "date": "2026年12月31日 0时44分",
   "categories": [
     {
       "id": "tech",
@@ -384,6 +384,13 @@
           "source": "Risto Uuk",
           "url": "https://artificialintelligenceact.eu/standard-setting-overview/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=standard-setting-overview",
           "time": "2022-12-16"
+        },
+        {
+          "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+          "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+          "source": "Matt Burgess",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+          "time": "2026-12-30"
         },
         {
           "title": "Vibe Printing Is the Future of Manufacturing",
