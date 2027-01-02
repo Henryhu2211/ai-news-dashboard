@@ -1,12 +1,152 @@
 {
-  "updateTime": "2027-01-01T01:00:50.543Z",
-  "date": "2027年1月1日 1时0分",
+  "updateTime": "2027-01-02T00:59:48.576Z",
+  "date": "2027年1月2日 0时59分",
   "categories": [
     {
       "id": "tech",
       "name": "技术突破",
       "icon": "📰",
       "news": [
+        {
+          "title": "A Brief History of Modern AI Systems",
+          "summary": "暂无摘要",
+          "source": "rbanffy",
+          "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Open source should be more open in the age of AI",
+          "summary": "暂无摘要",
+          "source": "robinhood",
+          "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+          "summary": "暂无摘要",
+          "source": "hassaanmomin",
+          "url": "https://www.youtube.com/watch?v=9fbYSfMysC8",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+          "summary": "暂无摘要",
+          "source": "jjgreen",
+          "url": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "What If AI Brought Us Back? – Human 1.0 – Sci-Fi Short Film [video]",
+          "summary": "暂无摘要",
+          "source": "marcosmr",
+          "url": "https://www.youtube.com/watch?v=T7AVHai89Hk",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "AI labs hire outside safety auditors under White House accord",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: Will AI-generated fiction eventually replace human-written fiction?",
+          "summary": "暂无摘要",
+          "source": "astonvilla",
+          "url": "https://news.ycombinator.com/item?id=51153651",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "US and Israel launch re-newed large scale attack on Iran",
+          "summary": "暂无摘要",
+          "source": "bhouston",
+          "url": "https://unn.ua/en/news/the-us-and-israel-launched-a-large-scale-attack-on-iran-reports-have-emerged-of-khameneis-death",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI is destroying the UK job market, programming roles among the most impacted",
+          "summary": "暂无摘要",
+          "source": "hackthemack",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Porkbun's AI-generated blog post shilling for .web",
+          "summary": "暂无摘要",
+          "source": "soulofmischief",
+          "url": "https://porkbun.com/tld/web",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/0xPlaygrounds/rig",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Show HN: A calm, accessible writing workspace with context-aware AI",
+          "summary": "暂无摘要",
+          "source": "ryzalyusoff",
+          "url": "https://writermode.io",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI has hollowed out low-friction networking",
+          "summary": "暂无摘要",
+          "source": "arnon",
+          "url": "https://arnon.dk/ai-has-hollowed-out-low-friction-networking/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: How can we as humans succeeded in a world with AI?",
+          "summary": "暂无摘要",
+          "source": "roschdal",
+          "url": "https://news.ycombinator.com/item?id=51152599",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Drop in compression library makes use of small language model to dominate",
+          "summary": "暂无摘要",
+          "source": "anonymousaligat",
+          "url": "https://github.com/ListeningPost/lpgz",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "A modest proposal: Leave the AI out of email",
+          "summary": "暂无摘要",
+          "source": "tosbourn",
+          "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
+          "summary": "暂无摘要",
+          "source": "tldrthelaw",
+          "url": "https://pivotthegame.com/bench/",
+          "time": "2027-01-01"
+        },
         {
           "title": "AI in science: 5 existential questions, answered",
           "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
@@ -139,6 +279,146 @@
           "source": "Google AI Blog",
           "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
           "time": "2026-12-08"
+        },
+        {
+          "title": "The Anthropic Situation Was Bad It Just Got Worse [video]",
+          "summary": "暂无摘要",
+          "source": "Bender",
+          "url": "https://www.youtube.com/watch?v=HGkvIC_IU-8",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "A Brief History of Modern AI Systems",
+          "summary": "暂无摘要",
+          "source": "rbanffy",
+          "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Open source should be more open in the age of AI",
+          "summary": "暂无摘要",
+          "source": "robinhood",
+          "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+          "summary": "暂无摘要",
+          "source": "hassaanmomin",
+          "url": "https://www.youtube.com/watch?v=9fbYSfMysC8",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+          "summary": "暂无摘要",
+          "source": "jjgreen",
+          "url": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "What If AI Brought Us Back? – Human 1.0 – Sci-Fi Short Film [video]",
+          "summary": "暂无摘要",
+          "source": "marcosmr",
+          "url": "https://www.youtube.com/watch?v=T7AVHai89Hk",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "\"Google pulled an Anthropic\"; can't recommend Gemini anymore",
+          "summary": "暂无摘要",
+          "source": "behnamoh",
+          "url": "https://twitter.com/OrganicGPT/status/2139147114974199865",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI labs hire outside safety auditors under White House accord",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: Will AI-generated fiction eventually replace human-written fiction?",
+          "summary": "暂无摘要",
+          "source": "astonvilla",
+          "url": "https://news.ycombinator.com/item?id=51153651",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI is destroying the UK job market, programming roles among the most impacted",
+          "summary": "暂无摘要",
+          "source": "hackthemack",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Porkbun's AI-generated blog post shilling for .web",
+          "summary": "暂无摘要",
+          "source": "soulofmischief",
+          "url": "https://porkbun.com/tld/web",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/0xPlaygrounds/rig",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Grok 5 has more horrendous terms than Anthropic",
+          "summary": "暂无摘要",
+          "source": "wg0",
+          "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Show HN: A calm, accessible writing workspace with context-aware AI",
+          "summary": "暂无摘要",
+          "source": "ryzalyusoff",
+          "url": "https://writermode.io",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI has hollowed out low-friction networking",
+          "summary": "暂无摘要",
+          "source": "arnon",
+          "url": "https://arnon.dk/ai-has-hollowed-out-low-friction-networking/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: How can we as humans succeeded in a world with AI?",
+          "summary": "暂无摘要",
+          "source": "roschdal",
+          "url": "https://news.ycombinator.com/item?id=51152599",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "A modest proposal: Leave the AI out of email",
+          "summary": "暂无摘要",
+          "source": "tosbourn",
+          "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/",
+          "time": "2027-01-01"
         }
       ]
     },
@@ -181,6 +461,146 @@
           "source": "Anthony Ha",
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "time": "2026-12-26"
+        },
+        {
+          "title": "A Brief History of Modern AI Systems",
+          "summary": "暂无摘要",
+          "source": "rbanffy",
+          "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Open source should be more open in the age of AI",
+          "summary": "暂无摘要",
+          "source": "robinhood",
+          "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+          "summary": "暂无摘要",
+          "source": "hassaanmomin",
+          "url": "https://www.youtube.com/watch?v=9fbYSfMysC8",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+          "summary": "暂无摘要",
+          "source": "jjgreen",
+          "url": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "What If AI Brought Us Back? – Human 1.0 – Sci-Fi Short Film [video]",
+          "summary": "暂无摘要",
+          "source": "marcosmr",
+          "url": "https://www.youtube.com/watch?v=T7AVHai89Hk",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "AI labs hire outside safety auditors under White House accord",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: Will AI-generated fiction eventually replace human-written fiction?",
+          "summary": "暂无摘要",
+          "source": "astonvilla",
+          "url": "https://news.ycombinator.com/item?id=51153651",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI is destroying the UK job market, programming roles among the most impacted",
+          "summary": "暂无摘要",
+          "source": "hackthemack",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Porkbun's AI-generated blog post shilling for .web",
+          "summary": "暂无摘要",
+          "source": "soulofmischief",
+          "url": "https://porkbun.com/tld/web",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/0xPlaygrounds/rig",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Show HN: A calm, accessible writing workspace with context-aware AI",
+          "summary": "暂无摘要",
+          "source": "ryzalyusoff",
+          "url": "https://writermode.io",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI has hollowed out low-friction networking",
+          "summary": "暂无摘要",
+          "source": "arnon",
+          "url": "https://arnon.dk/ai-has-hollowed-out-low-friction-networking/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: How can we as humans succeeded in a world with AI?",
+          "summary": "暂无摘要",
+          "source": "roschdal",
+          "url": "https://news.ycombinator.com/item?id=51152599",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "A modest proposal: Leave the AI out of email",
+          "summary": "暂无摘要",
+          "source": "tosbourn",
+          "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
+          "summary": "暂无摘要",
+          "source": "tldrthelaw",
+          "url": "https://pivotthegame.com/bench/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "New York's AI law: report critical incidents within 72 hours",
+          "summary": "暂无摘要",
+          "source": "mancerayder",
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI for Scientific Discovery: How Researchers Use Claude",
+          "summary": "暂无摘要",
+          "source": "JohnHammersley",
+          "url": "https://www.nber.org/papers/w36184",
+          "time": "2027-01-01"
         }
       ]
     },
@@ -391,6 +811,146 @@
           "source": "Risto Uuk",
           "url": "https://artificialintelligenceact.eu/standard-setting-overview/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=standard-setting-overview",
           "time": "2022-12-16"
+        },
+        {
+          "title": "A Brief History of Modern AI Systems",
+          "summary": "暂无摘要",
+          "source": "rbanffy",
+          "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Open source should be more open in the age of AI",
+          "summary": "暂无摘要",
+          "source": "robinhood",
+          "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+          "summary": "暂无摘要",
+          "source": "hassaanmomin",
+          "url": "https://www.youtube.com/watch?v=9fbYSfMysC8",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+          "summary": "暂无摘要",
+          "source": "jjgreen",
+          "url": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "What If AI Brought Us Back? – Human 1.0 – Sci-Fi Short Film [video]",
+          "summary": "暂无摘要",
+          "source": "marcosmr",
+          "url": "https://www.youtube.com/watch?v=T7AVHai89Hk",
+          "time": "2027-01-02"
+        },
+        {
+          "title": "Release of new Epstein files faces uncertain path even with new law",
+          "summary": "暂无摘要",
+          "source": "JumpCrisscross",
+          "url": "https://www.bbc.com/news/articles/cwx2e25pp62vo",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI labs hire outside safety auditors under White House accord",
+          "summary": "暂无摘要",
+          "source": "gmays",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: Will AI-generated fiction eventually replace human-written fiction?",
+          "summary": "暂无摘要",
+          "source": "astonvilla",
+          "url": "https://news.ycombinator.com/item?id=51153651",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI is destroying the UK job market, programming roles among the most impacted",
+          "summary": "暂无摘要",
+          "source": "hackthemack",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Porkbun's AI-generated blog post shilling for .web",
+          "summary": "暂无摘要",
+          "source": "soulofmischief",
+          "url": "https://porkbun.com/tld/web",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/0xPlaygrounds/rig",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent",
+          "summary": "暂无摘要",
+          "source": "Bluestein",
+          "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Show HN: A calm, accessible writing workspace with context-aware AI",
+          "summary": "暂无摘要",
+          "source": "ryzalyusoff",
+          "url": "https://writermode.io",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+          "summary": "暂无摘要",
+          "source": "pseudolus",
+          "url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "AI has hollowed out low-friction networking",
+          "summary": "暂无摘要",
+          "source": "arnon",
+          "url": "https://arnon.dk/ai-has-hollowed-out-low-friction-networking/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Ask HN: How can we as humans succeeded in a world with AI?",
+          "summary": "暂无摘要",
+          "source": "roschdal",
+          "url": "https://news.ycombinator.com/item?id=51152599",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "A modest proposal: Leave the AI out of email",
+          "summary": "暂无摘要",
+          "source": "tosbourn",
+          "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
+          "summary": "暂无摘要",
+          "source": "tldrthelaw",
+          "url": "https://pivotthegame.com/bench/",
+          "time": "2027-01-01"
+        },
+        {
+          "title": "New York's AI law: report critical incidents within 72 hours",
+          "summary": "暂无摘要",
+          "source": "mancerayder",
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+          "time": "2027-01-01"
         },
         {
           "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
